@@ -18,7 +18,8 @@
     "embeddings:build": "tsx src/cli/embeddings-build.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test",
-    "test": "vitest run"
+    "test": "vitest run",
+    "imagesearch:eval": "tsx src/cli/imagesearch-eval.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

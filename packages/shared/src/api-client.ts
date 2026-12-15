@@ -45,6 +45,7 @@ export function createApiClient(opts: ApiClientOptions) {
     signup: (email: string, password: string) => req<{ access_token: string }>('/auth/signup', json('POST', { email, password })),
     login: (email: string, password: string) => req<{ access_token: string }>('/auth/login', json('POST', { email, password })),
     me: () => req<Me>('/me'),
+    state: () => req<{ signedIn: boolean; favorites: string[]; follows: string[]; reminders: string[] }>('/me/state'),
     favorites: () => req<{ items: ProductCard[] }>('/me/favorites'),
     setFavorite: (productId: string, on: boolean) => req<{ ok: true }>(`/me/favorites/${productId}`, { method: on ? 'PUT' : 'DELETE' }),
     follows: () => req<{ brands: BrandSummary[] }>('/me/follows'),

@@ -24,7 +24,7 @@ export async function migrate(db: pg.Pool, log: (m: string) => void = console.lo
       log(`✓ ${f}`);
     } catch (e) {
       await c.query('rollback');
-      throw new Error(`Migration ${f} fehlgeschlagen: ${(e as Error).message}`);
+      throw new Error(`Migration ${f} fehlgeschlagen: ${(e as Error).message}`, { cause: e });
     } finally {
       c.release();
     }

@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: dropindex
+          POSTGRES_PASSWORD: dropindex
+          POSTGRES_DB: dropindex
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U dropindex" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      APP_ENV: test
+      DATABASE_URL: postgres://dropindex:dropindex@localhost:5432/dropindex
+      TEST_DATABASE_URL: postgres://dropindex:dropindex@localhost:5432/dropindex_test
+      AUTH_PROVIDER: local
+      AUTH_JWT_SECRET: ci-only-secret-0123456789abcdef0123456789
+      CRON_SECRET: ci-only
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+      EMBEDDING_PROVIDER: fixture
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - name: Integrationstests (Postgres + pgvector)
+        run: pnpm test
+      - name: Katalogprüfung (informativ, bis 200 Marken verifiziert sind)
+        run: pnpm catalog:check || true
+      - run: pnpm db:migrate && pnpm db:seed -- --dev
+      - run: pnpm build
+      - name: E2E (Playwright)
+        run: |
+          pnpm --filter web exec playwright install --with-deps chromium
+          pnpm --filter web start &
+          npx --yes wait-on http://localhost:3000
+          E2E_BASE_URL=http://localhost:3000 pnpm test:e2e
+      - name: App-Bundles (iOS/Android/Web)
+        run: pnpm mobile:export

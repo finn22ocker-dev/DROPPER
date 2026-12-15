@@ -1,0 +1,30 @@
+name: Marken verifizieren
+
+# Prüft die offiziellen Webauftritte aller Marken mit offenem Internetzugang und öffnet einen PR mit
+# aktualisierter data/brands.csv (Prüfdatum, Status, Hinweis). Manuell oder wöchentlich.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 5 * * 1'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm brands:verify -- --concurrency=6
+      - run: pnpm catalog:check || true
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/brand-verification
+          title: 'Markenprüfung: offizielle Webauftritte aktualisiert'
+          commit-message: 'Markenprüfung: data/brands.csv aktualisiert'
+          body: Automatische Prüfung der offiziellen Webauftritte (brands:verify). Bitte Stichproben ansehen, besonders Status „failed“.

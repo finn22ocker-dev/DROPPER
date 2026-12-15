@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "DROPINDEX",
+    "slug": "dropindex",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "dropindex",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0a0b",
+    "ios": {
+      "bundleIdentifier": "app.dropindex.mobile",
+      "supportsTablet": true,
+      "icon": "./assets/expo.icon",
+      "config": { "usesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "app.dropindex.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0b",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", { "backgroundColor": "#0a0a0b", "image": "./assets/images/splash-icon.png", "imageWidth": 76 }],
+      ["expo-image-picker", {
+        "photosPermission": "DROPINDEX nutzt deine Fotos, damit du ein Piece per Bildsuche im Katalog finden kannst.",
+        "cameraPermission": "DROPINDEX nutzt die Kamera, damit du ein Piece fotografieren und im Katalog finden kannst.",
+        "microphonePermission": false
+      }],
+      ["expo-notifications", { "color": "#d7ff3c", "defaultChannel": "drops" }],
+      "expo-secure-store"
+    ],
+    "experiments": { "typedRoutes": true, "reactCompiler": true }
+  }
+}

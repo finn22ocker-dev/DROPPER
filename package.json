@@ -3,7 +3,9 @@
   "private": true,
   "version": "0.1.0",
   "packageManager": "pnpm@10.28.0",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "setup": "pnpm install && pnpm db:migrate && pnpm db:seed",
     "dev": "pnpm --filter web dev",
@@ -19,6 +21,9 @@
     "lint": "pnpm -r --if-present lint",
     "typecheck": "pnpm -r --if-present typecheck",
     "test": "pnpm -r --if-present test",
-    "test:e2e": "pnpm --filter web test:e2e"
+    "test:e2e": "pnpm --filter web test:e2e",
+    "mobile": "pnpm --filter mobile start",
+    "mobile:export": "pnpm --filter mobile exec expo export --platform android --platform ios --platform web",
+    "imagesearch:eval": "pnpm --filter @dropindex/db imagesearch:eval"
   }
 }
