@@ -1,0 +1,720 @@
+{
+ "_meta": {
+  "source": "https://www.pegador.de/products.json?limit=250",
+  "shop_url": "https://www.pegador.de",
+  "brand_slug": "pegador",
+  "currency": "EUR",
+  "retrieved_at": "2026-12-15T13:30:00Z",
+  "method": "Öffentlicher Shopify-Produktfeed der offiziellen Website, per Web-Recherche abgerufen; erste 12 Produkte, Antwort war gekürzt."
+ },
+ "products": [
+  {
+   "title": "Signar Heavy Knit Beanie Beige",
+   "handle": "signar-heavy-knit-beanie-beige-white",
+   "product_type": "Beanies | Unisex",
+   "created_at": "2026-06-12T12:25:16+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "ONE SIZE",
+     "option1": "ONE SIZE",
+     "price": "24.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-6375-007/004"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-6375-007-004_Signar-Heavy-Knit-Beanie-Beige-White_-1.jpg?v=1784727452",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Jerez Oversized Longsleeve Dark Red",
+   "handle": "jerez-oversized-longsleeve-washed-dark-red-dusty-rose",
+   "product_type": "Longsleeves | Women",
+   "created_at": "2026-06-12T12:24:46+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7484-732/586-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-7484-732/586-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7484-732/586-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-7484-732/586-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7484-732/586-XL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7484-732-586_Jerez-Oversized-Longsleeve-Washed-Dark-Red-Dusty-Rose_-2.jpg?v=1784869098",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Bitola Oversized Hoodie Black",
+   "handle": "bitola-oversized-hoodie-washed-black",
+   "product_type": "Hoodies | Women",
+   "created_at": "2026-06-12T12:23:51+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7468-002-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7468-002-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7468-002-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7468-002-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7468-002-XL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7468-002_Bitola-Oversized-Hoodie-Washed-Black_-10.jpg?v=1784840002",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Senta Bootcut Jeans Faded Dark Blue",
+   "handle": "senta-bootcut-jeans-faded-dark-blue",
+   "product_type": "Jeans | Women",
+   "created_at": "2026-06-12T12:22:04+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "25",
+     "option1": "25",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-25"
+    },
+    {
+     "title": "26",
+     "option1": "26",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-26"
+    },
+    {
+     "title": "27",
+     "option1": "27",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-27"
+    },
+    {
+     "title": "28",
+     "option1": "28",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-28"
+    },
+    {
+     "title": "29",
+     "option1": "29",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-7424-643-29"
+    },
+    {
+     "title": "30",
+     "option1": "30",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-7424-643-30"
+    },
+    {
+     "title": "31",
+     "option1": "31",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-31"
+    },
+    {
+     "title": "32",
+     "option1": "32",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-32"
+    },
+    {
+     "title": "33",
+     "option1": "33",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7424-643-33"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7424-643_Senta-Bootcut-Jeans-Faded-Dark-Blue_16674.jpg?v=1784877239",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Signar Terry Raglan Sweater Vintage Black",
+   "handle": "signar-terry-raglan-sweater-vintage-black",
+   "product_type": "Sweater | Men",
+   "created_at": "2026-06-12T12:20:40+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "64.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-4618-065-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "64.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-4618-065-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "64.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-4618-065-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "64.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-4618-065-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "64.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-4618-065-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "64.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-4618-065-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-4618-065_Signar-Terry-Raglan-Sweater-Vintage-Black_-2.jpg?v=1784705902",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Logo Oversized Hoodie Dark Teal",
+   "handle": "logo-oversized-hoodie-washed-dark-teal-white",
+   "product_type": "Hoodies | Men",
+   "created_at": "2026-06-12T12:19:51+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-1103-733/004-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-1103-733/004-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-1103-733/004-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-1103-733/004-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-1103-733/004-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-1103-733/004-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-1103-733-004_Logo-Oversized-Hoodie-Washed-Dark-Teal-White.jpg?v=1784632880",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Tate Structured Oversized Sweater Grey",
+   "handle": "tate-structured-oversized-sweater-washed-grey",
+   "product_type": "Sweater | Men",
+   "created_at": "2026-06-12T12:18:56+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-6341-074-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6341-074-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6341-074-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-6341-074-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6341-074-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6341-074-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-6341-074_Tate-Structured-Oversized-Sweater-Washed-Grey.jpg?v=1784702241",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Massa Oversized Hoodie Dark Red",
+   "handle": "massa-oversized-hoodie-washed-dark-red",
+   "product_type": "Hoodies | Men",
+   "created_at": "2026-06-12T12:17:24+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7375-732-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7375-732-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7375-732-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7375-732-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7375-732-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "79.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7375-732-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7375-732_Massa-Oversized-Hoodie-Washed-Dark-Red_c00dcdf7-1d66-4f25-aea7-f347689d92d0.jpg?v=1784695769",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Signar Oversized Knit Sweater Grey",
+   "handle": "signar-oversized-knit-sweater-grey",
+   "product_type": "Sweater | Men",
+   "created_at": "2026-06-12T12:15:52+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6273-009-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6273-009-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6273-009-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6273-009-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6273-009-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-6273-009-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-6273-009_Signar-Oversized-Knit-Sweater-Grey_-2.jpg?v=1784629633",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Logo Oversized Knit Sweater Dark Teal",
+   "handle": "logo-oversized-knit-sweater-dark-teal",
+   "product_type": "Sweater | Men",
+   "created_at": "2026-06-12T12:15:31+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-3761-731-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-3761-731-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-3761-731-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-3761-731-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-3761-731-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-3761-731-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-3761-731_Logo-Oversized-Knit-Sweater-Dark-Teal_-2.jpg?v=1784630136",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Breda Oversized Tee Striped Butter Yellow",
+   "handle": "breda-oversized-tee-striped-butter-yellow",
+   "product_type": "Tees | Women",
+   "created_at": "2026-03-03T11:26:17+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7235-716-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7235-716-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7235-716-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7235-716-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "49.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-7235-716-XL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7235-716_Breda-Oversized-Tee--Striped-Butter-Yellow__-3.jpg?v=1777488439",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Jajce Heavy Oversized Tee Cloud Grey Melange",
+   "handle": "jajce-heavy-oversized-tee-cloud-grey-melange",
+   "product_type": "Tees | Women",
+   "created_at": "2026-03-03T11:25:31+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "39.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7199-700-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "39.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7199-700-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "39.95",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "PGDR-7199-700-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "39.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7199-700-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "39.95",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "PGDR-7199-700-XL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7199-700_Jajce-Heavy-Oversized-Tee--Cloud-Grey-Melange__-15.jpg?v=1777519355",
+     "position": 1
+    }
+   ]
+  }
+ ]
+}

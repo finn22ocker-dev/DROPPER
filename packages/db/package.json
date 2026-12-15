@@ -1,0 +1,44 @@
+{
+  "name": "@dropindex/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "migrate": "tsx src/cli/migrate.ts",
+    "seed": "tsx src/cli/seed.ts",
+    "catalog:check": "tsx src/cli/catalog-check.ts",
+    "brands:verify": "tsx src/cli/brands-verify.ts",
+    "import:csv": "tsx src/cli/import-csv.ts",
+    "feeds:run": "tsx src/cli/feeds-run.ts",
+    "jobs": "tsx src/cli/jobs.ts",
+    "embeddings:build": "tsx src/cli/embeddings-build.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src test",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^20.19.43",
+    "@types/pg": "^8.23.1",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@dropindex/shared": "workspace:*",
+    "@huggingface/transformers": "^4.3.2",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "jose": "^6.3.1",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.6",
+    "stripe": "^23.3.0",
+    "zod": "^4.6.7"
+  }
+}

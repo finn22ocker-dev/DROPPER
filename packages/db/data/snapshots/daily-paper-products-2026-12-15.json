@@ -1,0 +1,769 @@
+{
+ "_meta": {
+  "source": "https://www.dailypaperclothing.com/products.json?limit=250",
+  "shop_url": "https://www.dailypaperclothing.com",
+  "brand_slug": "daily-paper",
+  "currency": "EUR",
+  "currency_note": "Der Shopify-Feed nennt keine Währung; Preise sind in der Basiswährung des Shops. Daily Paper (Amsterdam) verkauft in EUR – beim Live-Abruf prüft der Adapter die Währung über /meta.json bzw. Konfiguration.",
+  "retrieved_at": "2026-12-15T13:30:00Z",
+  "method": "Öffentlicher Shopify-Produktfeed der offiziellen Website, per Web-Recherche abgerufen; Auswahl von 12 Produkten (bevorzugt mit Streichpreis), Antwort war gekürzt."
+ },
+ "products": [
+  {
+   "title": "Tea Leaf Grey Relaxed Puffer",
+   "handle": "tea-leaf-grey-relaxed-puffer",
+   "product_type": "Jackets",
+   "created_at": "2025-02-24T15:55:46+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "111.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364616"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "111.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364623"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "111.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364630"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "111.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797364647"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "111.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364654"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "111.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364661"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/RAGLANSLEEVEPUFFERJACKET_TEALEAF_Front.jpg?v=1753884655",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Black Monogram Short Puffer Jacket",
+   "handle": "black-monogram-short-puffer-jacket",
+   "product_type": "Jackets",
+   "created_at": "2024-07-29T13:07:43+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "167.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797345097"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "167.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797345103"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "167.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797345110"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "167.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797345127"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "167.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797345134"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "167.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797345141"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/MONOGRAMPUFFERJACKET_BLACK_FRONT_1.jpg?v=1722264309",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Black Ecargo Pants",
+   "handle": "black-ecargo-pants",
+   "product_type": "Pants",
+   "created_at": "2022-11-24T12:35:21+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "38.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797277107"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "38.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797277114"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "38.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797277121"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "38.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797277138"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "38.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797277145"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "38.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797277152"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/products/Ecargo-black_Front.jpg?v=1669645897",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "White Amsterdam Flagship Store Longsleeve",
+   "handle": "white-amsterdam-flagship-store-longsleeve",
+   "product_type": "Longsleeves",
+   "created_at": "2021-04-26T17:00:11+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "37.48",
+     "compare_at_price": "74.95",
+     "available": false,
+     "sku": "8719797212559"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "37.48",
+     "compare_at_price": "74.95",
+     "available": false,
+     "sku": "8719797212566"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "37.48",
+     "compare_at_price": "74.95",
+     "available": false,
+     "sku": "8719797212573"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "37.48",
+     "compare_at_price": "74.95",
+     "available": false,
+     "sku": "8719797212580"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "37.48",
+     "compare_at_price": "74.95",
+     "available": true,
+     "sku": "8719797212597"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "37.48",
+     "compare_at_price": "74.95",
+     "available": false,
+     "sku": "8719797212603"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/White-Amsterdam-Flagship-LS-Back-New_2.jpg?v=1693402413",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Sky Captain Blue Relaxed Puffer",
+   "handle": "sky-captain-blue-relaxed-puffer",
+   "product_type": "Jackets",
+   "created_at": "2025-02-24T15:55:46+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "139.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364678"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "139.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797364685"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "139.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797364692"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "139.95",
+     "compare_at_price": "279.95",
+     "available": false,
+     "sku": "8719797364708"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "139.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364715"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "139.95",
+     "compare_at_price": "279.95",
+     "available": true,
+     "sku": "8719797364722"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/RELAXED_PUFFER_SKY_CAPTAIN_Front.jpg?v=1740495983",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Black Light Cycle Hoodie",
+   "handle": "black-light-cycle-hoodie",
+   "product_type": "Hoodies",
+   "created_at": "2025-02-24T15:55:46+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "51.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797367310"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "51.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797367327"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "51.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797367334"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "51.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797367341"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "51.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797367358"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "51.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797367365"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/LIGHTCYCLEHOODIE_BLACK_Front.jpg?v=1759327734",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Black Burning Shield T-Shirt",
+   "handle": "burning-shield-tshirt-dp-black",
+   "product_type": "Clothing",
+   "created_at": "2025-11-11T16:47:26+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "25.95",
+     "compare_at_price": "64.95",
+     "available": true,
+     "sku": "8719797374431"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "25.95",
+     "compare_at_price": "64.95",
+     "available": true,
+     "sku": "8719797374448"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "25.95",
+     "compare_at_price": "64.95",
+     "available": true,
+     "sku": "8719797374455"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "25.95",
+     "compare_at_price": "64.95",
+     "available": true,
+     "sku": "8719797374462"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "25.95",
+     "compare_at_price": "64.95",
+     "available": false,
+     "sku": "8719797374479"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "25.95",
+     "compare_at_price": "64.95",
+     "available": true,
+     "sku": "8719797374486"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/BurningShieldT-shirt_Black_Front_54070826-4074-40b6-99c0-bb72a1dd5ff0.jpg?v=1762878897",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Black Maxime Dress",
+   "handle": "black-maxime-dress",
+   "product_type": "Dresses",
+   "created_at": "2021-11-22T10:41:42+01:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "64.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797225894"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "64.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797225900"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "64.95",
+     "compare_at_price": "129.95",
+     "available": true,
+     "sku": "8719797225917"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "64.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797225924"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "64.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797225931"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "64.95",
+     "compare_at_price": "129.95",
+     "available": false,
+     "sku": "8719797225948"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/products/Maximedressblack_Front_6f961027-1c61-47e6-8095-c86f540c106c.jpg?v=1698678704",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Black Ehowa Hoody",
+   "handle": "black-ehowa-hoody",
+   "product_type": "Sweaters",
+   "created_at": "2021-07-01T12:01:40+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181305"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181312"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181329"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797181336"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181343"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797181350"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/products/FW21-Essentials---Ehowa-Black-Front_3a62db32-6fe3-4e27-8ead-a378a29ea4ba.jpg?v=1667826736",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Allure Blue Ehowa Hoody",
+   "handle": "allure-blue-ehowa-hoody",
+   "product_type": "Sweaters",
+   "created_at": "2021-07-01T12:01:41+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "32.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181244"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "32.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181251"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "32.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181268"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "32.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181275"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "32.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181282"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "32.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797181299"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/products/FW21-Essentials---Ehowa-Allure-Blue-Front_77291fa2-6945-4784-8bfc-1cf82beb1a50.jpg?v=1667818092",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Grey Weather Ehowa Hoody",
+   "handle": "grey-weather-ehowa-hoody",
+   "product_type": "Sweaters",
+   "created_at": "2021-07-01T12:01:42+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181183"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181190"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797181206"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797181213"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797181220"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797181237"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/products/FW21-Essentials---Ehowa-Allure-Grey-Weather-Front_7425acf4-9f01-4bf5-b3a6-d6b72e1dc22e.jpg?v=1667834699",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "Grape Purple Ejog Pants",
+   "handle": "grape-purple-ejog-pants",
+   "product_type": "Pants",
+   "created_at": "2021-07-01T12:01:45+02:00",
+   "tags": [],
+   "variants": [
+    {
+     "title": "Extra Small",
+     "option1": "Extra Small",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797180940"
+    },
+    {
+     "title": "Small",
+     "option1": "Small",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797180957"
+    },
+    {
+     "title": "Medium",
+     "option1": "Medium",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797180964"
+    },
+    {
+     "title": "Large",
+     "option1": "Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797180971"
+    },
+    {
+     "title": "Extra Large",
+     "option1": "Extra Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": true,
+     "sku": "8719797180988"
+    },
+    {
+     "title": "Extra Extra Large",
+     "option1": "Extra Extra Large",
+     "price": "54.95",
+     "compare_at_price": "109.95",
+     "available": false,
+     "sku": "8719797180995"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0617/1881/files/dp-WW2-packshot-9.jpg?v=1728389041",
+     "position": 1
+    }
+   ]
+  }
+ ]
+}

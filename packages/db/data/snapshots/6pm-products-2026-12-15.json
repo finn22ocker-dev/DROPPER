@@ -1,0 +1,1722 @@
+{
+ "_meta": {
+  "source": "https://www.6pmseason.com/products.json?limit=250",
+  "shop_url": "https://www.6pmseason.com",
+  "brand_slug": "6pm",
+  "retrieved_at": "2026-12-15T13:20:00Z",
+  "method": "Öffentlicher Shopify-Produktfeed der offiziellen 6PM-Website, abgerufen per Web-Recherche (Container-Netz gesperrt). Unvollständig: Antwort wurde nach 21 Produkten abgeschnitten; beim letzten Produkt fehlen Größen L–XXL und Bilder. Der Live-Abruf über den Feed-Adapter ersetzt diesen Stand."
+ },
+ "products": [
+  {
+   "title": "IPHONE CASE LAVENDER",
+   "handle": "iphone-case-lavender",
+   "product_type": "Accessoires",
+   "created_at": "2024-03-26T10:15:50+01:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "6PMPLUS",
+    "active",
+    "plus-iphonecases"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "iPhone 11",
+     "option1": "iPhone 11",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP11"
+    },
+    {
+     "title": "iPhone 11 Pro",
+     "option1": "iPhone 11 Pro",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "40007-8020-IP11P"
+    },
+    {
+     "title": "iPhone 12",
+     "option1": "iPhone 12",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "40007-8020-IP12"
+    },
+    {
+     "title": "iPhone 12 Pro",
+     "option1": "iPhone 12 Pro",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "40007-8020-IP12P"
+    },
+    {
+     "title": "iPhone 13",
+     "option1": "iPhone 13",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP13"
+    },
+    {
+     "title": "iPhone 13 Pro",
+     "option1": "iPhone 13 Pro",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "40007-8020-IP13P"
+    },
+    {
+     "title": "iPhone 13 Pro Max",
+     "option1": "iPhone 13 Pro Max",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "40007-8020-IP13PM"
+    },
+    {
+     "title": "iPhone 14",
+     "option1": "iPhone 14",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP14"
+    },
+    {
+     "title": "iPhone 14 Pro",
+     "option1": "iPhone 14 Pro",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP14P"
+    },
+    {
+     "title": "iPhone 14 Pro Max",
+     "option1": "iPhone 14 Pro Max",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "40007-8020-IP14PM"
+    },
+    {
+     "title": "iPhone 15",
+     "option1": "iPhone 15",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP15"
+    },
+    {
+     "title": "iPhone 15 Pro",
+     "option1": "iPhone 15 Pro",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP15M"
+    },
+    {
+     "title": "iPhone 15 Pro Max",
+     "option1": "iPhone 15 Pro Max",
+     "price": "29.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "40007-8020-IP15PM"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_Handyhuelle1.jpg?v=1741954238",
+     "position": 1
+    }
+   ]
+  },
+  {
+   "title": "6PM+ T-SHIRT REGULAR FIT MID GREY MELANGE",
+   "handle": "6pm-t-shirt-regular-fit-mid-grey-melange",
+   "product_type": "T-Shirts",
+   "created_at": "2026-07-31T12:11:46+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "6PMPLUS",
+    "active",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "13200-1130-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/IMG_6002.jpg?v=1795614259",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/IMG_6003.jpg?v=1795614260",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "T-SHIRT REGULAR FIT DARK EMERALD",
+   "handle": "t-shirt-regular-fit-dark-emerald",
+   "product_type": "T-Shirts",
+   "created_at": "2025-08-27T18:47:48+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "6PMPLUS",
+    "active"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-1030-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_-000200_1_-min_0e6d36c1-013f-480a-9441-95649f6c21fa.jpg?v=1761138387",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_-000204_1_-min_de7f6cf8-44a9-4c3d-9a3d-1729d0e3f3ca.jpg?v=1761138390",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "T-SHIRT REGULAR FIT ICE BLUE",
+   "handle": "t-shirt-regular-fit-ice-blue",
+   "product_type": "T-Shirts",
+   "created_at": "2025-03-27T15:42:16+01:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "6PMPLUS",
+    "active",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "44.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "13200-3390-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/6PM_25-05-23_000080.jpg?v=1748442527",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/1337x2005-6PM-_0038_250520_6PM_ECOM_LOOK_47_2717.png?v=1748596726",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "RIB HENLEY",
+   "handle": "rib-henley",
+   "product_type": "Longsleeves",
+   "created_at": "2026-11-16T17:13:34+01:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "14086-1000-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "14086-1000-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "14086-1000-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "14086-1000-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "14086-1000-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "14086-1000-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "39.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "14086-1000-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0842.jpg?v=1795164014",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY24390.jpg?v=1795164014",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "VINTAGE WASH SWEATPANTS THUNDERSTORM",
+   "handle": "vintage-wash-sweatpants-thunderstorm",
+   "product_type": "Sweatpants",
+   "created_at": "2026-09-29T16:51:32+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-3190-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0813.jpg?v=1794390963",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22183.jpg?v=1795164093",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "VINTAGE WASH SWEATPANTS RAINCLOUD",
+   "handle": "vintage-wash-sweatpants-raincloud",
+   "product_type": "Sweatpants",
+   "created_at": "2026-09-29T16:51:32+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21082-1230-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0819_7f736fd3-d5ca-4dce-9e80-9d7edcdd2efd.jpg?v=1795164179",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY21933.jpg?v=1795164179",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "TWO TONE DISTRESSED ZIP HOODIE BLACK/ECRU",
+   "handle": "two-tone-distressed-zip-hoodie-black-ecru",
+   "product_type": "Zip Hoodie",
+   "created_at": "2026-09-29T16:51:31+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-100P-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0860.jpg?v=1794391395",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22877.jpg?v=1795164365",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "TWO TONE DISTRESSED ZIP HOODIE LIGHT GREY MELANGE",
+   "handle": "two-tone-distressed-zip-hoodie-light-grey-melange",
+   "product_type": "Zip Hoodie",
+   "created_at": "2026-09-29T16:51:30+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "74.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11107-1020-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0850_cbe2f0ae-b118-4bb5-9a6b-d99bffdd63bd.jpg?v=1795164493",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22354.jpg?v=1795164493",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "TWO TONE DISTRESSED OPEN LEG JOGGER ECRU/BLACK",
+   "handle": "two-tone-distressed-open-leg-jogger-ecru-black",
+   "product_type": "Sweatpants",
+   "created_at": "2026-09-29T16:51:29+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-221A-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0787_6de73eb5-09e3-424f-8199-8419396806c6.jpg?v=1795164652",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22828.jpg?v=1795164651",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "TWO TONE DISTRESSED OPEN LEG JOGGER LIGHT GREY MELANGE",
+   "handle": "two-tone-distressed-open-leg-jogger-light-grey-melange",
+   "product_type": "Sweatpants",
+   "created_at": "2026-09-29T16:51:28+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "21074-1020-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0795_81033519-5d4a-4d21-b9de-0ab059090815.jpg?v=1795164902",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22306.jpg?v=1795164902",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "TWO TONE DISTRESSED HOODIE ECRU/BLACK",
+   "handle": "two-tone-distressed-hoodie-ecru-black",
+   "product_type": "Hoodies",
+   "created_at": "2026-09-29T16:51:27+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "11106-221A-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0866_82e0d137-d70d-4d11-afb1-7c57a4f990b3.jpg?v=1795165003",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22776.jpg?v=1795165003",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "FLANNEL SHIRT GREEN/ORANGE",
+   "handle": "flannel-shirt-green-orange",
+   "product_type": "Shirts",
+   "created_at": "2026-09-29T16:51:27+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "64.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "16031-400A-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-10-09_6PM_0876_0c0b6296-2c67-47e4-a585-7c556a19440f.jpg?v=1795165070",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY24464.jpg?v=1795165069",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "VINTAGE WASHED SWEATER THUNDERSTORM",
+   "handle": "vintage-washed-sweater-thunderstorm",
+   "product_type": "Crewnecks",
+   "created_at": "2026-09-29T16:51:26+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-3190-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-3190-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-3190-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-3190-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "12202-3190-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "12202-3190-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "12202-3190-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0834_cb5bf547-a22b-4440-8bd7-ac43f0fc612e.jpg?v=1795165434",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY22241.jpg?v=1795165433",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "VINTAGE WASHED SWEATER RAINCLOUD",
+   "handle": "vintage-washed-sweater-raincloud",
+   "product_type": "Crewnecks",
+   "created_at": "2026-09-29T16:48:19+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-1230-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-1230-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-1230-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "12202-1230-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "12202-1230-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "12202-1230-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "12202-1230-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0825_089d81b7-7861-4aca-9741-83c13ec7e282.jpg?v=1795165497",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY21994.jpg?v=1795165497",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "NYLON TRACK JACKET BLACK",
+   "handle": "nylon-track-jacket-black",
+   "product_type": "Trackjackets",
+   "created_at": "2026-09-29T16:48:18+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-1000-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-10-12_6PM_0948_85caf397-51c1-4d59-b31b-db966cfa987f.jpg?v=1795165629",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY21442.jpg?v=1795165629",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "NYLON TRACK JACKET ECRU",
+   "handle": "nylon-track-jacket-ecru",
+   "product_type": "Trackjackets",
+   "created_at": "2026-09-29T16:48:18+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "33051-2210-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-10-12_6PM_0953_a8811927-8f62-4254-9bc7-61fcbe2f9fd4.jpg?v=1795165746",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY21753.jpg?v=1795165746",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "NYLON TRACK PANTS BLACK",
+   "handle": "nylon-track-pants-black",
+   "product_type": "Trackpants",
+   "created_at": "2026-09-29T16:48:17+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-1000-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-10-09_6PM_0918_ec38bce9-3266-4fd1-bc22-2e8381a26df5.jpg?v=1795165978",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY21381.jpg?v=1795165978",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "NYLON TRACK PANTS ECRU",
+   "handle": "nylon-track-pants-ecru",
+   "product_type": "Trackpants",
+   "created_at": "2026-09-29T16:48:16+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-2210-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-2210-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-2210-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-2210-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-2210-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "23045-2210-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "69.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "23045-2210-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-10-09_6PM_0910_54511e28-b42c-4e99-b150-cb2bad36b4f3.jpg?v=1795166113",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY21654.jpg?v=1795166113",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "SUPER WIDE CAMO CARGO PANTS",
+   "handle": "super-wide-camo-cargo-pants",
+   "product_type": "Cargos",
+   "created_at": "2026-09-29T16:48:15+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "bottom"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "24006-5555-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "24006-5555-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "24006-5555-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "24006-5555-M"
+    },
+    {
+     "title": "L",
+     "option1": "L",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "24006-5555-L"
+    },
+    {
+     "title": "XL",
+     "option1": "XL",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "24006-5555-XL"
+    },
+    {
+     "title": "XXL",
+     "option1": "XXL",
+     "price": "79.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "24006-5555-XXL"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/26-09-30_6PM_0807_221b80e6-06cb-47c7-9ae8-af183fb664bd.jpg?v=1795166317",
+     "position": 1
+    },
+    {
+     "src": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/2026_10_6PM_BLACK_FRODAY24861.jpg?v=1795166316",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "title": "PLAID PUFFER  JACKET STONE BLUE",
+   "handle": "plaid-puffer-jacket-stone-blue",
+   "product_type": "Jackets",
+   "created_at": "2026-09-25T14:22:13+02:00",
+   "updated_at": "2026-12-15T14:19:56+01:00",
+   "tags": [
+    "active",
+    "blackweek26",
+    "top"
+   ],
+   "vendor": "6PM",
+   "variants": [
+    {
+     "title": "XXS",
+     "option1": "XXS",
+     "price": "129.00",
+     "compare_at_price": null,
+     "available": false,
+     "sku": "31056-3230-XXS"
+    },
+    {
+     "title": "XS",
+     "option1": "XS",
+     "price": "129.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "31056-3230-XS"
+    },
+    {
+     "title": "S",
+     "option1": "S",
+     "price": "129.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "31056-3230-S"
+    },
+    {
+     "title": "M",
+     "option1": "M",
+     "price": "129.00",
+     "compare_at_price": null,
+     "available": true,
+     "sku": "31056-3230-M"
+    }
+   ],
+   "images": []
+  }
+ ]
+}

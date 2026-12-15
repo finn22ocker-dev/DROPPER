@@ -1,0 +1,24 @@
+{
+  "name": "dropindex",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "pnpm install && pnpm db:migrate && pnpm db:seed",
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "db:migrate": "pnpm --filter @dropindex/db migrate",
+    "db:seed": "pnpm --filter @dropindex/db seed",
+    "catalog:check": "pnpm --filter @dropindex/db catalog:check",
+    "brands:verify": "pnpm --filter @dropindex/db brands:verify",
+    "import:csv": "pnpm --filter @dropindex/db import:csv",
+    "feeds:run": "pnpm --filter @dropindex/db feeds:run",
+    "jobs": "pnpm --filter @dropindex/db jobs",
+    "embeddings:build": "pnpm --filter @dropindex/db embeddings:build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "test:e2e": "pnpm --filter web test:e2e"
+  }
+}
