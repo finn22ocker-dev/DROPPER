@@ -16,3 +16,5 @@ export * from './jobs/run';
 export * from './jobs/notifications';
 export * from './imagesearch/embedder';
 export * from './imagesearch/search';
+export * from './imagesearch/fixtures';
+export * from './admin';

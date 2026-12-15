@@ -31,6 +31,9 @@ importers:
       react-dom:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
+      server-only:
+        specifier: ^0.0.1
+        version: 0.0.1
       sharp:
         specifier: ^0.35.6
         version: 0.35.6(@types/node@20.19.43)
@@ -89,9 +92,6 @@ importers:
       sharp:
         specifier: ^0.35.6
         version: 0.35.6(@types/node@20.19.43)
-      stripe:
-        specifier: ^23.3.0
-        version: 23.3.0(@types/node@20.19.43)
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -108,6 +108,9 @@ importers:
       eslint:
         specifier: ^10.17.0
         version: 10.17.0
+      stripe:
+        specifier: 23.3.0
+        version: 23.3.0(@types/node@20.19.43)
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -2236,6 +2239,9 @@ packages:
   serialize-error@8.1.0:
     resolution: {integrity: sha512-3NnuWfM6vBYoy5gZFvHiYsVbafvI9vZv/+jlIigFn4oP4zjNPK3LhcY0xSCgeb1a5L8jO71Mit9LlNoi2UfDDQ==}
     engines: {node: '>=10'}
+
+  server-only@0.0.1:
+    resolution: {integrity: sha512-qepMx2JxAa5jjfzxG79yPPq+8BuFToHd1hm7kI+Z4zAq1ftQiP7HcxMhDDItrbtwVeLg/cY2JnKnrcFkmiswNA==}
 
   set-function-length@1.2.2:
     resolution: {integrity: sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg==}
@@ -4700,6 +4706,8 @@ snapshots:
   serialize-error@8.1.0:
     dependencies:
       type-fest: 0.20.2
+
+  server-only@0.0.1: {}
 
   set-function-length@1.2.2:
     dependencies:

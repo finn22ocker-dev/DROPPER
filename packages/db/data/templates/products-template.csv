@@ -1,0 +1,2 @@
+brand_slug,external_ref,product_name,category,color,product_url,shop_slug,shop_name,shop_url,price_eur,compare_at_eur,compare_at_basis,availability,sizes,image_url,description,released_at
+6pm,BEISPIEL-001,"Beispielname (Zeile vor dem Import ersetzen)",hoodie,Black,https://www.6pmseason.com/products/beispiel,6pm-store,6PM Store,https://www.6pmseason.com,,,,unknown,S|M|L,,"Preis/Verfügbarkeit leer lassen, wenn unbekannt",

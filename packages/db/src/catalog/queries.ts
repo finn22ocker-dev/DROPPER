@@ -28,7 +28,8 @@ export async function listReleases(q: Queryable, opts: { range?: ReleaseRange; t
   const tz = opts.tz ?? 'Europe/Berlin';
   const now = opts.now ?? new Date();
   const params: unknown[] = [tz, now];
-  const where = [`r.publish_status = 'published'`, `b.status = 'published'`];
+  // $2 (jetzt) wird immer typisiert referenziert, auch wenn kein Zeitfilter aktiv ist.
+  const where = [`r.publish_status = 'published'`, `b.status = 'published'`, `$2::timestamptz is not null`];
   const localDay = `(case when r.time_confirmed then (r.release_at at time zone $1)::date else r.release_date end)`;
   const today = `(($2::timestamptz) at time zone $1)::date`;
   if (opts.range === 'today') where.push(`${localDay} = ${today}`);
