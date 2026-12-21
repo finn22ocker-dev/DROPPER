@@ -1,223 +1,237 @@
 slug,name,country,segment,official_url,official_channel,instagram_url,source_url,verified_at,verification_status,verification_note
 nofs,NOFS,GB,independent,https://www.instagram.com/noneofus/,instagram,https://www.instagram.com/noneofus/,https://www.instagram.com/noneofus/,2026-12-15,verified,"Offizieller Instagram-Kanal „NOFS ® (@noneofus)“, per Websuche am 2026-12-15 bestätigt. Mehrere Shops nutzen den Namen NOFS ohne Nachweis; keiner davon ist als offiziell hinterlegt."
 6pm,6PM,DE,independent,https://www.6pmseason.com,website,https://www.instagram.com/6pmseason/,https://www.6pmseason.com/,2026-12-15,verified,"Offizielle Website (Titel „6PM | OFFICIAL WEBSITE“) mit Shop und Social-Links, Abruf über Web-Recherche am 2026-12-15"
-nike,Nike,US,sneaker,https://www.nike.com,website,,https://www.nike.com,,pending,
-adidas,adidas,DE,sneaker,https://www.adidas.com,website,,https://www.adidas.com,,pending,
-new-balance,New Balance,US,sneaker,https://www.newbalance.com,website,,https://www.newbalance.com,,pending,
-asics,ASICS,JP,sneaker,https://www.asics.com,website,,https://www.asics.com,,pending,
-puma,PUMA,DE,sneaker,https://www.puma.com,website,,https://www.puma.com,,pending,
-reebok,Reebok,US,sneaker,https://www.reebok.com,website,,https://www.reebok.com,,pending,
-converse,Converse,US,sneaker,https://www.converse.com,website,,https://www.converse.com,,pending,
-vans,Vans,US,sneaker,https://www.vans.com,website,,https://www.vans.com,,pending,
-saucony,Saucony,US,sneaker,https://www.saucony.com,website,,https://www.saucony.com,,pending,
-hoka,HOKA,US,sneaker,https://www.hoka.com,website,,https://www.hoka.com,,pending,
-on,On,CH,sneaker,https://www.on.com,website,,https://www.on.com,,pending,
-mizuno,Mizuno,JP,sneaker,https://www.mizuno.com,website,,https://www.mizuno.com,,pending,
-diadora,Diadora,IT,sneaker,https://www.diadora.com,website,,https://www.diadora.com,,pending,
-le-coq-sportif,Le Coq Sportif,FR,sneaker,https://www.lecoqsportif.com,website,,https://www.lecoqsportif.com,,pending,
-k-swiss,K-Swiss,US,sneaker,https://www.kswiss.com,website,,https://www.kswiss.com,,pending,
-karhu,Karhu,FI,sneaker,https://www.karhu.com,website,,https://www.karhu.com,,pending,
-onitsuka-tiger,Onitsuka Tiger,JP,sneaker,https://www.onitsukatiger.com,website,,https://www.onitsukatiger.com,,pending,
-autry,Autry,US,sneaker,https://www.autry-usa.com,website,,https://www.autry-usa.com,,pending,
-veja,Veja,FR,sneaker,https://www.veja-store.com,website,,https://www.veja-store.com,,pending,
-brooks,Brooks,US,sneaker,https://www.brooksrunning.com,website,,https://www.brooksrunning.com,,pending,
-altra,Altra,US,sneaker,https://www.altrarunning.com,website,,https://www.altrarunning.com,,pending,
-merrell,Merrell,US,outdoor,https://www.merrell.com,website,,https://www.merrell.com,,pending,
-salomon,Salomon,FR,outdoor,https://www.salomon.com,website,,https://www.salomon.com,,pending,
-clarks,Clarks,GB,sneaker,https://www.clarks.com,website,,https://www.clarks.com,,pending,
-common-projects,Common Projects,US,sneaker,https://www.commonprojects.com,website,,https://www.commonprojects.com,,pending,
-golden-goose,Golden Goose,IT,sneaker,https://www.goldengoose.com,website,,https://www.goldengoose.com,,pending,
-filling-pieces,Filling Pieces,NL,sneaker,https://www.fillingpieces.com,website,,https://www.fillingpieces.com,,pending,
-axel-arigato,Axel Arigato,SE,sneaker,https://www.axelarigato.com,website,,https://www.axelarigato.com,,pending,
-timberland,Timberland,US,outdoor,https://www.timberland.com,website,,https://www.timberland.com,,pending,
-dr-martens,Dr. Martens,GB,streetwear,https://www.drmartens.com,website,,https://www.drmartens.com,,pending,
-birkenstock,Birkenstock,DE,streetwear,https://www.birkenstock.com,website,,https://www.birkenstock.com,,pending,
-crocs,Crocs,US,streetwear,https://www.crocs.com,website,,https://www.crocs.com,,pending,
-dc-shoes,DC Shoes,US,skate,https://www.dcshoes.com,website,,https://www.dcshoes.com,,pending,
-etnies,etnies,US,skate,https://www.etnies.com,website,,https://www.etnies.com,,pending,
-fila,FILA,KR,sportswear,https://www.fila.com,website,,https://www.fila.com,,pending,
-umbro,Umbro,GB,sportswear,https://www.umbro.com,website,,https://www.umbro.com,,pending,
-champion,Champion,US,sportswear,https://www.champion.com,website,,https://www.champion.com,,pending,
-ellesse,ellesse,GB,sportswear,https://www.ellesse.com,website,,https://www.ellesse.com,,pending,
-sergio-tacchini,Sergio Tacchini,IT,sportswear,https://www.sergiotacchini.com,website,,https://www.sergiotacchini.com,,pending,
-lacoste,Lacoste,FR,sportswear,https://www.lacoste.com,website,,https://www.lacoste.com,,pending,
-fred-perry,Fred Perry,GB,sportswear,https://www.fredperry.com,website,,https://www.fredperry.com,,pending,
-hummel,hummel,DK,sportswear,https://www.hummel.net,website,,https://www.hummel.net,,pending,
-under-armour,Under Armour,US,sportswear,https://www.underarmour.com,website,,https://www.underarmour.com,,pending,
-kangol,Kangol,GB,streetwear,https://www.kangol.com,website,,https://www.kangol.com,,pending,
-new-era,New Era,US,streetwear,https://www.neweracap.com,website,,https://www.neweracap.com,,pending,
-47-brand,'47,US,streetwear,https://www.47brand.com,website,,https://www.47brand.com,,pending,
-mitchell-ness,Mitchell & Ness,US,sportswear,https://www.mitchellandness.com,website,,https://www.mitchellandness.com,,pending,
-arcteryx,Arc'teryx,CA,outdoor,https://www.arcteryx.com,website,,https://www.arcteryx.com,,pending,
-the-north-face,The North Face,US,outdoor,https://www.thenorthface.com,website,,https://www.thenorthface.com,,pending,
-patagonia,Patagonia,US,outdoor,https://www.patagonia.com,website,,https://www.patagonia.com,,pending,
-columbia,Columbia,US,outdoor,https://www.columbia.com,website,,https://www.columbia.com,,pending,
-moncler,Moncler,IT,designer,https://www.moncler.com,website,,https://www.moncler.com,,pending,
-canada-goose,Canada Goose,CA,outdoor,https://www.canadagoose.com,website,,https://www.canadagoose.com,,pending,
-napapijri,Napapijri,IT,outdoor,https://www.napapijri.com,website,,https://www.napapijri.com,,pending,
-helly-hansen,Helly Hansen,NO,outdoor,https://www.hellyhansen.com,website,,https://www.hellyhansen.com,,pending,
-fjallraven,Fjällräven,SE,outdoor,https://www.fjallraven.com,website,,https://www.fjallraven.com,,pending,
-mammut,Mammut,CH,outdoor,https://www.mammut.com,website,,https://www.mammut.com,,pending,
-jack-wolfskin,Jack Wolfskin,DE,outdoor,https://www.jack-wolfskin.com,website,,https://www.jack-wolfskin.com,,pending,
-snow-peak,Snow Peak,JP,outdoor,https://www.snowpeak.com,website,,https://www.snowpeak.com,,pending,
-and-wander,and wander,JP,outdoor,https://www.andwander.com,website,,https://www.andwander.com,,pending,
-gramicci,Gramicci,US,outdoor,https://www.gramicci.com,website,,https://www.gramicci.com,,pending,
-acronym,ACRONYM,DE,designer,https://acrnm.com,website,,https://acrnm.com,,pending,
-afield-out,Afield Out,US,outdoor,https://www.afieldout.com,website,,https://www.afieldout.com,,pending,
-stone-island,Stone Island,IT,streetwear,https://www.stoneisland.com,website,,https://www.stoneisland.com,,pending,
-cp-company,C.P. Company,IT,streetwear,https://www.cpcompany.com,website,,https://www.cpcompany.com,,pending,
-carhartt-wip,Carhartt WIP,DE,streetwear,https://www.carhartt-wip.com,website,,https://www.carhartt-wip.com,,pending,
-dickies,Dickies,US,streetwear,https://www.dickies.com,website,,https://www.dickies.com,,pending,
-stussy,Stüssy,US,streetwear,https://www.stussy.com,website,,https://www.stussy.com,,pending,
-supreme,Supreme,US,streetwear,https://www.supreme.com,website,,https://www.supreme.com,,pending,
-palace,Palace,GB,skate,https://www.palaceskateboards.com,website,,https://www.palaceskateboards.com,,pending,
-kith,Kith,US,streetwear,https://kith.com,website,,https://kith.com,,pending,
-bape,BAPE,JP,streetwear,https://bape.com,website,,https://bape.com,,pending,
-off-white,Off-White,IT,designer,https://www.off---white.com,website,,https://www.off---white.com,,pending,
-fear-of-god,Fear of God,US,designer,https://fearofgod.com,website,,https://fearofgod.com,,pending,
-aime-leon-dore,Aimé Leon Dore,US,streetwear,https://www.aimeleondore.com,website,,https://www.aimeleondore.com,,pending,
-corteiz,Corteiz,GB,independent,https://www.crtz.xyz,website,,https://www.crtz.xyz,,pending,
-trapstar,Trapstar,GB,streetwear,https://www.trapstarlondon.com,website,,https://www.trapstarlondon.com,,pending,
-represent,Represent,GB,streetwear,https://representclo.com,website,,https://representclo.com,,pending,
-palm-angels,Palm Angels,IT,designer,https://www.palmangels.com,website,,https://www.palmangels.com,,pending,
-amiri,AMIRI,US,designer,https://amiri.com,website,,https://amiri.com,,pending,
-rhude,RHUDE,US,designer,https://www.rhude.com,website,,https://www.rhude.com,,pending,
-gallery-dept,Gallery Dept.,US,designer,https://gallerydept.com,website,,https://gallerydept.com,,pending,
-chrome-hearts,Chrome Hearts,US,designer,https://www.chromehearts.com,website,,https://www.chromehearts.com,,pending,
-hellstar,Hellstar,US,independent,https://hellstar.com,website,,https://hellstar.com,,pending,
-sp5der,Sp5der,US,independent,https://sp5derworldwide.com,website,,https://sp5derworldwide.com,,pending,
-broken-planet,Broken Planet,GB,independent,https://www.brokenplanetmarket.com,website,,https://www.brokenplanetmarket.com,,pending,
-cole-buxton,Cole Buxton,GB,independent,https://colebuxton.com,website,,https://colebuxton.com,,pending,
-nicce,Nicce,GB,streetwear,https://www.nicce.com,website,,https://www.nicce.com,,pending,
-daily-paper,Daily Paper,NL,streetwear,https://www.dailypaperclothing.com,website,,https://www.dailypaperclothing.com,,pending,
-patta,Patta,NL,streetwear,https://www.patta.nl,website,,https://www.patta.nl,,pending,
-pegador,Pegador,DE,streetwear,https://www.pegador.de,website,,https://www.pegador.de,,pending,
-karl-kani,Karl Kani,US,streetwear,https://www.karlkani.com,website,,https://www.karlkani.com,,pending,
-sixth-june,Sixth June,FR,streetwear,https://www.sixth-june.com,website,,https://www.sixth-june.com,,pending,
-unfair-athletics,Unfair Athletics,DE,streetwear,https://www.unfairathletics.com,website,,https://www.unfairathletics.com,,pending,
-alpha-industries,Alpha Industries,US,streetwear,https://www.alphaindustries.com,website,,https://www.alphaindustries.com,,pending,
-obey,OBEY,US,streetwear,https://obeyclothing.com,website,,https://obeyclothing.com,,pending,
-huf,HUF,US,skate,https://hufworldwide.com,website,,https://hufworldwide.com,,pending,
-element,Element,US,skate,https://www.elementbrand.com,website,,https://www.elementbrand.com,,pending,
-thrasher,Thrasher,US,skate,https://www.thrashermagazine.com,website,,https://www.thrashermagazine.com,,pending,
-polar-skate-co,Polar Skate Co.,SE,skate,https://www.polarskateco.com,website,,https://www.polarskateco.com,,pending,
-dime,Dime,CA,skate,https://dimemtl.com,website,,https://dimemtl.com,,pending,
-fucking-awesome,Fucking Awesome,US,skate,https://fuckingawesome.com,website,,https://fuckingawesome.com,,pending,
-bronze-56k,Bronze 56K,US,skate,https://bronze56k.com,website,,https://bronze56k.com,,pending,
-butter-goods,Butter Goods,AU,skate,https://www.buttergoods.com,website,,https://www.buttergoods.com,,pending,
-pop-trading-company,Pop Trading Company,NL,skate,https://poptradingcompany.com,website,,https://poptradingcompany.com,,pending,
-last-resort-ab,Last Resort AB,SE,skate,https://lastresortab.com,website,,https://lastresortab.com,,pending,
-gx1000,GX1000,US,skate,https://gx1000.com,website,,https://gx1000.com,,pending,
-alltimers,Alltimers,US,skate,https://alltimers.com,website,,https://alltimers.com,,pending,
-bianca-chandon,Bianca Chandon,US,skate,https://biancachandon.com,website,,https://biancachandon.com,,pending,
-quartersnacks,Quartersnacks,US,skate,https://quartersnacks.com,website,,https://quartersnacks.com,,pending,
-santa-cruz,Santa Cruz,US,skate,https://santacruzskateboards.com,website,,https://santacruzskateboards.com,,pending,
-globe,Globe,AU,skate,https://globebrand.com,website,,https://globebrand.com,,pending,
-primitive,Primitive,US,skate,https://primitiveskate.com,website,,https://primitiveskate.com,,pending,
-diamond-supply-co,Diamond Supply Co.,US,skate,https://www.diamondsupplyco.com,website,,https://www.diamondsupplyco.com,,pending,
-ripndip,RIPNDIP,US,skate,https://www.ripndipclothing.com,website,,https://www.ripndipclothing.com,,pending,
-brixton,Brixton,US,skate,https://www.brixton.com,website,,https://www.brixton.com,,pending,
-rvca,RVCA,US,skate,https://www.rvca.com,website,,https://www.rvca.com,,pending,
-volcom,Volcom,US,skate,https://www.volcom.com,website,,https://www.volcom.com,,pending,
-quiksilver,Quiksilver,US,skate,https://www.quiksilver.com,website,,https://www.quiksilver.com,,pending,
-billabong,Billabong,AU,skate,https://www.billabong.com,website,,https://www.billabong.com,,pending,
-lrg,LRG,US,streetwear,https://l-r-g.com,website,,https://l-r-g.com,,pending,
-mishka,Mishka,US,streetwear,https://mishkanyc.com,website,,https://mishkanyc.com,,pending,
-brain-dead,Brain Dead,US,streetwear,https://wearebraindead.com,website,,https://wearebraindead.com,,pending,
-noah,Noah,US,streetwear,https://noahny.com,website,,https://noahny.com,,pending,
-awake-ny,Awake NY,US,streetwear,https://awakenewyork.com,website,,https://awakenewyork.com,,pending,
-online-ceramics,Online Ceramics,US,independent,https://onlineceramics.com,website,,https://onlineceramics.com,,pending,
-pleasures,Pleasures,US,streetwear,https://pleasuresnow.com,website,,https://pleasuresnow.com,,pending,
-undercover,Undercover,JP,designer,https://undercoverism.com,website,,https://undercoverism.com,,pending,
-neighborhood,NEIGHBORHOOD,JP,streetwear,https://www.neighborhood.jp,website,,https://www.neighborhood.jp,,pending,
-wtaps,WTAPS,JP,streetwear,https://www.wtaps.com,website,,https://www.wtaps.com,,pending,
-human-made,Human Made,JP,streetwear,https://humanmade.jp,website,,https://humanmade.jp,,pending,
-visvim,visvim,JP,designer,https://www.visvim.tv,website,,https://www.visvim.tv,,pending,
-sacai,sacai,JP,designer,https://www.sacai.jp,website,,https://www.sacai.jp,,pending,
-comme-des-garcons,Comme des Garçons,JP,designer,https://www.comme-des-garcons.com,website,,https://www.comme-des-garcons.com,,pending,
-maison-kitsune,Maison Kitsuné,FR,designer,https://maisonkitsune.com,website,,https://maisonkitsune.com,,pending,
-a-cold-wall,A-COLD-WALL*,GB,designer,https://www.a-cold-wall.com,website,,https://www.a-cold-wall.com,,pending,
-martine-rose,Martine Rose,GB,designer,https://www.martine-rose.com,website,,https://www.martine-rose.com,,pending,
-wales-bonner,Wales Bonner,GB,designer,https://walesbonner.net,website,,https://walesbonner.net,,pending,
-ader-error,ADER error,KR,streetwear,https://adererror.com,website,,https://adererror.com,,pending,
-thisisneverthat,thisisneverthat,KR,streetwear,https://thisisneverthat.com,website,,https://thisisneverthat.com,,pending,
-wooyoungmi,WOOYOUNGMI,KR,designer,https://www.wooyoungmi.com,website,,https://www.wooyoungmi.com,,pending,
-heron-preston,Heron Preston,US,designer,https://www.heronpreston.com,website,,https://www.heronpreston.com,,pending,
-ambush,AMBUSH,JP,designer,https://www.ambushdesign.com,website,,https://www.ambushdesign.com,,pending,
-undefeated,Undefeated,US,streetwear,https://undefeated.com,website,,https://undefeated.com,,pending,
-billionaire-boys-club,Billionaire Boys Club,US,streetwear,https://www.bbcicecream.com,website,,https://www.bbcicecream.com,,pending,
-places-faces,Places+Faces,GB,streetwear,https://placesplusfaces.com,website,,https://placesplusfaces.com,,pending,
-denim-tears,Denim Tears,US,streetwear,https://denimtears.com,website,,https://denimtears.com,,pending,
-who-decides-war,Who Decides War,US,designer,https://whodecideswar.com,website,,https://whodecideswar.com,,pending,
-eric-emanuel,Eric Emanuel,US,streetwear,https://ericemanuel.com,website,,https://ericemanuel.com,,pending,
-sporty-rich,Sporty & Rich,US,streetwear,https://sportyandrich.com,website,,https://sportyandrich.com,,pending,
-madhappy,Madhappy,US,streetwear,https://www.madhappy.com,website,,https://www.madhappy.com,,pending,
-anti-social-social-club,Anti Social Social Club,US,streetwear,https://www.antisocialsocialclub.com,website,,https://www.antisocialsocialclub.com,,pending,
-ksubi,Ksubi,AU,streetwear,https://ksubi.com,website,,https://ksubi.com,,pending,
-purple-brand,PURPLE BRAND,US,designer,https://www.purple-brand.com,website,,https://www.purple-brand.com,,pending,
-acne-studios,Acne Studios,SE,designer,https://www.acnestudios.com,website,,https://www.acnestudios.com,,pending,
-our-legacy,Our Legacy,SE,designer,https://www.ourlegacy.com,website,,https://www.ourlegacy.com,,pending,
-norse-projects,Norse Projects,DK,streetwear,https://www.norseprojects.com,website,,https://www.norseprojects.com,,pending,
-wood-wood,Wood Wood,DK,streetwear,https://www.woodwood.com,website,,https://www.woodwood.com,,pending,
-han-kjobenhavn,Han Kjøbenhavn,DK,designer,https://www.hankjobenhavn.com,website,,https://www.hankjobenhavn.com,,pending,
-soulland,Soulland,DK,streetwear,https://www.soulland.com,website,,https://www.soulland.com,,pending,
-arte-antwerp,Arte Antwerp,BE,streetwear,https://www.arte-antwerp.com,website,,https://www.arte-antwerp.com,,pending,
-asket,ASKET,SE,streetwear,https://www.asket.com,website,,https://www.asket.com,,pending,
-colorful-standard,Colorful Standard,DK,streetwear,https://colorfulstandard.com,website,,https://colorfulstandard.com,,pending,
-pas-normal-studios,Pas Normal Studios,DK,sportswear,https://pasnormalstudios.com,website,,https://pasnormalstudios.com,,pending,
-satisfy,Satisfy,FR,sportswear,https://satisfyrunning.com,website,,https://satisfyrunning.com,,pending,
-ciele,Ciele Athletics,CA,sportswear,https://cieleathletics.com,website,,https://cieleathletics.com,,pending,
-district-vision,District Vision,US,sportswear,https://www.districtvision.com,website,,https://www.districtvision.com,,pending,
-soar-running,Soar Running,GB,sportswear,https://soarrunning.com,website,,https://soarrunning.com,,pending,
-ami-paris,AMI Paris,FR,designer,https://www.amiparis.com,website,,https://www.amiparis.com,,pending,
-casablanca,Casablanca,FR,designer,https://casablancaparis.com,website,,https://casablancaparis.com,,pending,
-marine-serre,Marine Serre,FR,designer,https://www.marineserre.com,website,,https://www.marineserre.com,,pending,
-jacquemus,Jacquemus,FR,designer,https://www.jacquemus.com,website,,https://www.jacquemus.com,,pending,
-apc,A.P.C.,FR,designer,https://www.apc.fr,website,,https://www.apc.fr,,pending,
-avnier,AVNIER,FR,streetwear,https://avnier.com,website,,https://avnier.com,,pending,
-drole-de-monsieur,Drôle de Monsieur,FR,streetwear,https://droledemonsieur.com,website,,https://droledemonsieur.com,,pending,
-gcds,GCDS,IT,designer,https://gcds.com,website,,https://gcds.com,,pending,
-iuter,IUTER,IT,streetwear,https://www.iuter.com,website,,https://www.iuter.com,,pending,
-pompeii,Pompeii,ES,sneaker,https://pompeiibrand.com,website,,https://pompeiibrand.com,,pending,
-y-3,Y-3,DE,designer,https://www.y-3.com,website,,https://www.y-3.com,,pending,
-raf-simons,Raf Simons,BE,designer,https://rafsimons.com,website,,https://rafsimons.com,,pending,
-vetements,Vetements,CH,designer,https://vetementswebsite.com,website,,https://vetementswebsite.com,,pending,
-maison-margiela,Maison Margiela,FR,designer,https://www.maisonmargiela.com,website,,https://www.maisonmargiela.com,,pending,
-jil-sander,Jil Sander,DE,designer,https://www.jilsander.com,website,,https://www.jilsander.com,,pending,
-rick-owens,Rick Owens,FR,designer,https://www.rickowens.eu,website,,https://www.rickowens.eu,,pending,
-balenciaga,Balenciaga,FR,designer,https://www.balenciaga.com,website,,https://www.balenciaga.com,,pending,
-givenchy,Givenchy,FR,designer,https://www.givenchy.com,website,,https://www.givenchy.com,,pending,
-prada,Prada,IT,designer,https://www.prada.com,website,,https://www.prada.com,,pending,
-gucci,Gucci,IT,designer,https://www.gucci.com,website,,https://www.gucci.com,,pending,
-louis-vuitton,Louis Vuitton,FR,designer,https://www.louisvuitton.com,website,,https://www.louisvuitton.com,,pending,
-dior,Dior,FR,designer,https://www.dior.com,website,,https://www.dior.com,,pending,
-loewe,LOEWE,ES,designer,https://www.loewe.com,website,,https://www.loewe.com,,pending,
-bottega-veneta,Bottega Veneta,IT,designer,https://www.bottegaveneta.com,website,,https://www.bottegaveneta.com,,pending,
-kenzo,KENZO,FR,designer,https://www.kenzo.com,website,,https://www.kenzo.com,,pending,
-lanvin,Lanvin,FR,designer,https://www.lanvin.com,website,,https://www.lanvin.com,,pending,
-alexander-mcqueen,Alexander McQueen,GB,designer,https://www.alexandermcqueen.com,website,,https://www.alexandermcqueen.com,,pending,
-burberry,Burberry,GB,designer,https://www.burberry.com,website,,https://www.burberry.com,,pending,
-ralph-lauren,Ralph Lauren,US,designer,https://www.ralphlauren.com,website,,https://www.ralphlauren.com,,pending,
-tommy-hilfiger,Tommy Hilfiger,US,streetwear,https://www.tommy.com,website,,https://www.tommy.com,,pending,
-calvin-klein,Calvin Klein,US,streetwear,https://www.calvinklein.com,website,,https://www.calvinklein.com,,pending,
-levis,Levi's,US,streetwear,https://www.levi.com,website,,https://www.levi.com,,pending,
-wrangler,Wrangler,US,streetwear,https://www.wrangler.com,website,,https://www.wrangler.com,,pending,
-lee,Lee,US,streetwear,https://www.lee.com,website,,https://www.lee.com,,pending,
-diesel,Diesel,IT,designer,https://www.diesel.com,website,,https://www.diesel.com,,pending,
-g-star-raw,G-Star RAW,NL,streetwear,https://www.g-star.com,website,,https://www.g-star.com,,pending,
-hugo-boss,BOSS,DE,designer,https://www.hugoboss.com,website,,https://www.hugoboss.com,,pending,
-barbour,Barbour,GB,outdoor,https://www.barbour.com,website,,https://www.barbour.com,,pending,
-herschel,Herschel Supply Co.,CA,streetwear,https://herschel.com,website,,https://herschel.com,,pending,
-eastpak,Eastpak,US,streetwear,https://www.eastpak.com,website,,https://www.eastpak.com,,pending,
-jansport,JanSport,US,streetwear,https://www.jansport.com,website,,https://www.jansport.com,,pending,
-iriedaily,Iriedaily,DE,streetwear,https://www.iriedaily.com,website,,https://www.iriedaily.com,,pending,
-mazine,Mazine,DE,streetwear,https://www.mazine.de,website,,https://www.mazine.de,,pending,
-djinns,Djinns,DE,streetwear,https://www.djinns.de,website,,https://www.djinns.de,,pending,
-cleptomanicx,Cleptomanicx,DE,skate,https://www.cleptomanicx.com,website,,https://www.cleptomanicx.com,,pending,
-ragwear,Ragwear,DE,streetwear,https://www.ragwear.com,website,,https://www.ragwear.com,,pending,
-alife-and-kickin,Alife and Kickin,DE,streetwear,https://www.alifeandkickin.com,website,,https://www.alifeandkickin.com,,pending,
-armedangels,ARMEDANGELS,DE,streetwear,https://www.armedangels.com,website,,https://www.armedangels.com,,pending,
-ucon-acrobatics,Ucon Acrobatics,DE,streetwear,https://www.ucon-acrobatics.com,website,,https://www.ucon-acrobatics.com,,pending,
-snocks,SNOCKS,DE,streetwear,https://snocks.com,website,,https://snocks.com,,pending,
-merz-b-schwanen,Merz b. Schwanen,DE,streetwear,https://www.merzbschwanen.com,website,,https://www.merzbschwanen.com,,pending,
-ottolinger,Ottolinger,DE,designer,https://ottolinger.com,website,,https://ottolinger.com,,pending,
+nike,Nike,US,sneaker,https://www.nike.com,website,,https://www.nike.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Nike. Just Do It. Nike.com“, Domain www.nike.com → https://www.nike.com/"
+adidas,adidas,DE,sneaker,https://www.adidas.com,website,,https://www.adidas.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.adidas.com → https://www.adidas.com/"
+new-balance,New Balance,US,sneaker,https://www.newbalance.com,website,,https://www.newbalance.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Shoes, Sneakers, &amp; Athletic Wear - New Balance“, Domain www.newbalance.com → https://www.newbalance.com/"
+asics,ASICS,JP,sneaker,https://www.asics.com,website,,https://www.asics.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.asics.com → https://www.asics.com/us/en-us/"
+puma,PUMA,DE,sneaker,https://www.puma.com,website,,https://www.puma.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PUMA.com | Clothing, Shoes, Accessories | PUMA US“, Domain us.puma.com → https://us.puma.com/us/en"
+reebok,Reebok,US,sneaker,https://www.reebok.com,website,,https://www.reebok.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Reebok® Official Site | Life is Not a Spectator Sport“, Domain www.reebok.com → https://www.reebok.com/"
+converse,Converse,US,sneaker,https://www.converse.com,website,,https://www.converse.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.converse.com → https://www.converse.com/"
+vans,Vans,US,sneaker,https://www.vans.com,website,,https://www.vans.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Vans®. Off the Wall Since &#x27;66. Vans.com | Vans US“, Domain www.vans.com → https://www.vans.com/en-us"
+saucony,Saucony,US,sneaker,https://www.saucony.com,website,,https://www.saucony.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Running Shoes, Clothing, &amp; Accessories | Saucony US“, Domain www.saucony.com → https://www.saucony.com/en/home"
+hoka,HOKA,US,sneaker,https://www.hoka.com,website,,https://www.hoka.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+on,On,CH,sneaker,https://www.on.com,website,,https://www.on.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „On | Swiss Performance Running Shoes &amp; Clothing“, Domain www.on.com → https://www.on.com/en-us/"
+mizuno,Mizuno,JP,sneaker,https://www.mizuno.com,website,,https://www.mizuno.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Mizuno | Sports Equipment, Clothing, and Gear“, Domain usa.mizuno.com → https://usa.mizuno.com/"
+diadora,Diadora,IT,sneaker,https://www.diadora.com,website,,https://www.diadora.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Diadora: Shoes, Clothing and Accessories“, Domain www.diadora.com → https://www.diadora.com/"
+le-coq-sportif,Le Coq Sportif,FR,sneaker,https://www.lecoqsportif.com,website,,https://www.lecoqsportif.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Le Coq Sportif: French sports clothing and shoes brand“, Domain www.lecoqsportif.com → https://www.lecoqsportif.com/en-us"
+k-swiss,K-Swiss,US,sneaker,https://www.kswiss.com,website,,https://www.kswiss.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „K-Swiss: Tennis and Pickleball Shoes &amp; Apparel | Official Store
+ &ndash; K-S“, Domain kswiss.com → https://kswiss.com/"
+karhu,Karhu,FI,sneaker,https://www.karhu.com,website,,https://www.karhu.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Karhu - Finnish Sports Brand - Quality Sneakers and Running Shoes
+  
+  
+  
+    &“, Domain karhu.com → https://karhu.com/"
+onitsuka-tiger,Onitsuka Tiger,JP,sneaker,https://www.onitsukatiger.com,website,,https://www.onitsukatiger.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Onitsuka Tiger Official Site | Onitsuka Tiger“, Domain www.onitsukatiger.com → https://www.onitsukatiger.com/us/en-us/"
+autry,Autry,US,sneaker,https://www.autry-usa.com,website,,https://www.autry-usa.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.autry-usa.com → https://www.autry-usa.com/"
+veja,Veja,FR,sneaker,https://www.veja-store.com,website,,https://www.veja-store.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.veja-store.com → https://www.veja-store.com/"
+brooks,Brooks,US,sneaker,https://www.brooksrunning.com,website,,https://www.brooksrunning.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Brooks Running Shoes, Gear, and Apparel for Men &amp; Women | Brooks Running“, Domain www.brooksrunning.com → https://www.brooksrunning.com/en_us"
+altra,Altra,US,sneaker,https://www.altrarunning.com,website,,https://www.altrarunning.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Running Shoes with FootShape™ Comfort | Altra Running US“, Domain www.altrarunning.com → https://www.altrarunning.com/en-us"
+merrell,Merrell,US,outdoor,https://www.merrell.com,website,,https://www.merrell.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Merrell Official: Top Rated Hiking Footwear &amp; Outdoor Gear“, Domain www.merrell.com → https://www.merrell.com/US/en/home"
+salomon,Salomon,FR,outdoor,https://www.salomon.com,website,,https://www.salomon.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „SALOMON | Running shoes and clothing, trail running, hiking, ski and snowboard |“, Domain www.salomon.com → https://www.salomon.com/en-us"
+clarks,Clarks,GB,sneaker,https://www.clarks.com,website,,https://www.clarks.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.clarks.com → https://www.clarks.com/"
+common-projects,Common Projects,US,sneaker,https://www.commonprojects.com,website,,https://www.commonprojects.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+golden-goose,Golden Goose,IT,sneaker,https://www.goldengoose.com,website,,https://www.goldengoose.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Golden Goose: sneaker e abbigliamento uomo e donna | Golden Goose IT“, Domain www.goldengoose.com → https://www.goldengoose.com/it/it"
+filling-pieces,Filling Pieces,NL,sneaker,https://www.fillingpieces.com,website,,https://www.fillingpieces.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Filling Pieces® Official Webshop“, Domain www.fillingpieces.com → https://www.fillingpieces.com/"
+axel-arigato,Axel Arigato,SE,sneaker,https://www.axelarigato.com,website,,https://www.axelarigato.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „AXEL ARIGATO - Official Online Store“, Domain axelarigato.com → https://axelarigato.com/"
+timberland,Timberland,US,outdoor,https://www.timberland.com,website,,https://www.timberland.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Iconic Shoes, Outdoor Clothing, &amp; Accessories | Timberland“, Domain www.timberland.com → https://www.timberland.com/en-us"
+dr-martens,Dr. Martens,GB,streetwear,https://www.drmartens.com,website,,https://www.drmartens.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Dr. Martens® US Official“, Domain www.drmartens.com → https://www.drmartens.com/us/en/"
+birkenstock,Birkenstock,DE,streetwear,https://www.birkenstock.com,website,,https://www.birkenstock.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Sandals, Shoes &amp; Clogs | BIRKENSTOCK United States | Homepage“, Domain www.birkenstock.com → https://www.birkenstock.com/us"
+crocs,Crocs,US,streetwear,https://www.crocs.com,website,,https://www.crocs.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Crocs“, Domain www.crocs.com → https://www.crocs.com/"
+dc-shoes,DC Shoes,US,skate,https://www.dcshoes.com,website,,https://www.dcshoes.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „DC Shoes® Skate Shoes &amp; Snowboard Boots“, Domain www.dcshoes.com → https://www.dcshoes.com/"
+etnies,etnies,US,skate,https://www.etnies.com,website,,https://www.etnies.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „etnies Official Store | Skate Shoes by Skateboarders since 1986“, Domain etnies.com → https://etnies.com/"
+fila,FILA,KR,sportswear,https://www.fila.com,website,,https://www.fila.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Sites-FILA-Site“, Domain www.fila.com → https://www.fila.com/"
+umbro,Umbro,GB,sportswear,https://www.umbro.com,website,,https://www.umbro.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Home | Umbro“, Domain www.umbro.com → https://www.umbro.com/"
+champion,Champion,US,sportswear,https://www.champion.com,website,,https://www.champion.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Champion® Official Site | What Do You Champion?“, Domain www.champion.com → https://www.champion.com/"
+ellesse,ellesse,GB,sportswear,https://www.ellesse.com,website,,https://www.ellesse.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Sportswear, Everyday Clothing &amp; Footwear
+ &ndash; ellesse“, Domain ellesse.com → https://ellesse.com/"
+sergio-tacchini,Sergio Tacchini,IT,sportswear,https://www.sergiotacchini.com,website,,https://www.sergiotacchini.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Sergio Tacchini | Premium Tennis, Polos &amp; Tracksuits“, Domain www.sergiotacchini.com → https://www.sergiotacchini.com/"
+lacoste,Lacoste,FR,sportswear,https://www.lacoste.com,website,,https://www.lacoste.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Polos, Clothing & Apparel Online | LACOSTE“, Domain www.lacoste.com → https://www.lacoste.com/us/"
+fred-perry,Fred Perry,GB,sportswear,https://www.fredperry.com,website,,https://www.fredperry.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.fredperry.com → https://www.fredperry.com/"
+hummel,hummel,DK,sportswear,https://www.hummel.net,website,,https://www.hummel.net,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „hummel® | Browse clothing, shoes and accessories“, Domain hummel.net → https://hummel.net/"
+under-armour,Under Armour,US,sportswear,https://www.underarmour.com,website,,https://www.underarmour.com,,failed,2026-12-21: HTTP 418 → https://www.underarmour.com/
+kangol,Kangol,GB,streetwear,https://www.kangol.com,website,,https://www.kangol.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „The Official Kangol® Store“, Domain kangol.com → https://kangol.com/"
+new-era,New Era,US,streetwear,https://www.neweracap.com,website,,https://www.neweracap.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „New Era | New Era Hats &amp; Apparel
+ &ndash; New Era Cap“, Domain www.neweracap.com → https://www.neweracap.com/"
+47-brand,'47,US,streetwear,https://www.47brand.com,website,,https://www.47brand.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „’47 | Sports Hats, Apparel &amp; Gear | Licensed Sports Merchandise
+&ndash; &#39“, Domain www.47brand.com → https://www.47brand.com/"
+mitchell-ness,Mitchell & Ness,US,sportswear,https://www.mitchellandness.com,website,,https://www.mitchellandness.com,,failed,"2026-12-21: HTTP 403, kein Markenbezug erkennbar → https://www.mitchellandness.com/"
+arcteryx,Arc'teryx,CA,outdoor,https://www.arcteryx.com,website,,https://www.arcteryx.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain arcteryx.com → https://arcteryx.com/us/en"
+the-north-face,The North Face,US,outdoor,https://www.thenorthface.com,website,,https://www.thenorthface.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „The North Face® Outdoor Clothing &amp; Gear | The North Face“, Domain www.thenorthface.com → https://www.thenorthface.com/en-us"
+patagonia,Patagonia,US,outdoor,https://www.patagonia.com,website,,https://www.patagonia.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Patagonia Outdoor Clothing & Gear“, Domain www.patagonia.com → https://www.patagonia.com/home/"
+columbia,Columbia,US,outdoor,https://www.columbia.com,website,,https://www.columbia.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.columbia.com → https://www.columbia.com/"
+moncler,Moncler,IT,designer,https://www.moncler.com,website,,https://www.moncler.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.moncler.com → https://www.moncler.com/en-us/"
+canada-goose,Canada Goose,CA,outdoor,https://www.canadagoose.com,website,,https://www.canadagoose.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Luxury Performance Outerwear &amp; Clothing | Canada Goose“, Domain www.canadagoose.com → https://www.canadagoose.com/en-us"
+napapijri,Napapijri,IT,outdoor,https://www.napapijri.com,website,,https://www.napapijri.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Sale Up to 40% Off | Napapijri Official Website“, Domain www.napapijri.com → https://www.napapijri.com/en-gb"
+helly-hansen,Helly Hansen,NO,outdoor,https://www.hellyhansen.com,website,,https://www.hellyhansen.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.hellyhansen.com → https://www.hellyhansen.com/"
+fjallraven,Fjällräven,SE,outdoor,https://www.fjallraven.com,website,,https://www.fjallraven.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.fjallraven.com → https://www.fjallraven.com/"
+mammut,Mammut,CH,outdoor,https://www.mammut.com,website,,https://www.mammut.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Mammut: High-Performance Gear for Every Mountain Experience | Mammut“, Domain www.mammut.com → https://www.mammut.com/us/en"
+jack-wolfskin,Jack Wolfskin,DE,outdoor,https://www.jack-wolfskin.com,website,,https://www.jack-wolfskin.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Outdoor Apparel, Footwear &amp; Equipment | JACK WOLFSKIN“, Domain www.jack-wolfskin.com → https://www.jack-wolfskin.com/en-gb"
+snow-peak,Snow Peak,JP,outdoor,https://www.snowpeak.com,website,,https://www.snowpeak.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.snowpeak.com → https://www.snowpeak.com/"
+and-wander,and wander,JP,outdoor,https://www.andwander.com,website,,https://www.andwander.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „and wander ONLINE STORE“, Domain www.andwander.com → https://www.andwander.com/"
+gramicci,Gramicci,US,outdoor,https://www.gramicci.com,website,,https://www.gramicci.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Gramicci | Lifestyle Clothing Brand | High Quality Shirts and Pants“, Domain gramicci.com → https://gramicci.com/"
+acronym,ACRONYM,DE,designer,https://acrnm.com,website,,https://acrnm.com,,failed,"2026-12-21: HTTP 403, kein Markenbezug erkennbar → https://acrnm.com/"
+afield-out,Afield Out,US,outdoor,https://www.afieldout.com,website,,https://www.afieldout.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Afield Out®“, Domain afieldout.com → https://afieldout.com/"
+stone-island,Stone Island,IT,streetwear,https://www.stoneisland.com,website,,https://www.stoneisland.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Stone Island: Men&#x27;s Clothing, Outerwear and Accessories“, Domain www.stoneisland.com → https://www.stoneisland.com/en-us/"
+cp-company,C.P. Company,IT,streetwear,https://www.cpcompany.com,website,,https://www.cpcompany.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „C.P. Company: The Original Italian Sportswear Brand“, Domain www.cpcompany.com → https://www.cpcompany.com/en-us/"
+carhartt-wip,Carhartt WIP,DE,streetwear,https://www.carhartt-wip.com,website,,https://www.carhartt-wip.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Official Carhartt WIP Store Germany“, Domain www.carhartt-wip.com → https://www.carhartt-wip.com/en-de"
+dickies,Dickies,US,streetwear,https://www.dickies.com,website,,https://www.dickies.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Dickies Official Site | Durable Workwear and Apparel Since 1922 US“, Domain www.dickies.com → https://www.dickies.com/en-us"
+stussy,Stüssy,US,streetwear,https://www.stussy.com,website,,https://www.stussy.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Stüssy“, Domain www.stussy.com → https://www.stussy.com/"
+supreme,Supreme,US,streetwear,https://www.supreme.com,website,,https://www.supreme.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Supreme“, Domain supreme.com → https://supreme.com/"
+palace,Palace,GB,skate,https://www.palaceskateboards.com,website,,https://www.palaceskateboards.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PALACE SKATEBOARDS“, Domain usa.palaceskateboards.com → https://usa.palaceskateboards.com/"
+kith,Kith,US,streetwear,https://kith.com,website,,https://kith.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Kith
+ &ndash; Homepage“, Domain kith.com → https://kith.com/"
+bape,BAPE,JP,streetwear,https://bape.com,website,,https://bape.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain jp.bape.com → https://jp.bape.com/"
+off-white,Off-White,IT,designer,https://www.off---white.com,website,,https://www.off---white.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Off-White™ jackets, hoodies, sneakers and accessories for iconic outfits“, Domain www.off---white.com → https://www.off---white.com/en-us/"
+fear-of-god,Fear of God,US,designer,https://fearofgod.com,website,,https://fearofgod.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Fear of God | Official Store“, Domain fearofgod.com → https://fearofgod.com/"
+aime-leon-dore,Aimé Leon Dore,US,streetwear,https://www.aimeleondore.com,website,,https://www.aimeleondore.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Aimé Leon Dore“, Domain www.aimeleondore.com → https://www.aimeleondore.com/"
+corteiz,Corteiz,GB,independent,https://www.crtz.xyz,website,,https://www.crtz.xyz,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.corteiz.com → https://www.corteiz.com/password"
+trapstar,Trapstar,GB,streetwear,https://www.trapstarlondon.com,website,,https://www.trapstarlondon.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Trapstar London | Official Store &amp; Marvel Collection“, Domain uk.trapstarlondon.com → https://uk.trapstarlondon.com/"
+represent,Represent,GB,streetwear,https://representclo.com,website,,https://representclo.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Luxury British Streetwear | Official US Store®
+        | REPRESENT“, Domain representclo.com → https://representclo.com/"
+palm-angels,Palm Angels,IT,designer,https://www.palmangels.com,website,,https://www.palmangels.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Palm Angels® Streetwear Clothing for Men, Women &amp; Kids“, Domain www.palmangels.com → https://www.palmangels.com/en-us/"
+amiri,AMIRI,US,designer,https://amiri.com,website,,https://amiri.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „AMIRI Official Site | Discover The New Collection“, Domain amiri.com → https://amiri.com/"
+rhude,RHUDE,US,designer,https://www.rhude.com,website,,https://www.rhude.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+gallery-dept,Gallery Dept.,US,designer,https://gallerydept.com,website,,https://gallerydept.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Gallery Dept. Official Site | Disruptive Art &amp; Classic Craftsmanship &ndash;“, Domain gallerydept.com → https://gallerydept.com/"
+chrome-hearts,Chrome Hearts,US,designer,https://www.chromehearts.com,website,,https://www.chromehearts.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Chrome Hearts“, Domain www.chromehearts.com → https://www.chromehearts.com/"
+hellstar,Hellstar,US,independent,https://hellstar.com,website,,https://hellstar.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Hellstar &ndash; HELLSTAR“, Domain hellstar.com → https://hellstar.com/"
+sp5der,Sp5der,US,independent,https://sp5derworldwide.com,website,,https://sp5derworldwide.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „SP5DER WORLDWIDE“ → https://kingspider.co/"
+broken-planet,Broken Planet,GB,independent,https://www.brokenplanetmarket.com,website,,https://www.brokenplanetmarket.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Broken Planet | Official Site“, Domain www.brokenplanet.com → https://www.brokenplanet.com/"
+cole-buxton,Cole Buxton,GB,independent,https://colebuxton.com,website,,https://colebuxton.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Cole Buxton™ | Ready to wear luxury sportswear“, Domain www.colebuxton.com → https://www.colebuxton.com/"
+nicce,Nicce,GB,streetwear,https://www.nicce.com,website,,https://www.nicce.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „nicce.com is for sale — Get a price in 24 hours | GoDaddy“ → https://forsale.godaddy.com/forsale/NICCE.COM?utm_source=TDFS&utm_medium=sn_affiliate_click&utm_campaign=TDFS_GoDaddy_DLS&traffic_type=TDFS&traffic_id=GoDaddy_DLS"
+daily-paper,Daily Paper,NL,streetwear,https://www.dailypaperclothing.com,website,,https://www.dailypaperclothing.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.dailypaperclothing.com → https://www.dailypaperclothing.com/"
+patta,Patta,NL,streetwear,https://www.patta.nl,website,,https://www.patta.nl,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Patta Exclusive Sneakers“, Domain patta.nl → https://patta.nl/"
+pegador,Pegador,DE,streetwear,https://www.pegador.de,website,,https://www.pegador.de,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PEGADOR® – Elevated Streetwear | Offizieller Onlineshop“, Domain pegador.com → https://pegador.com/"
+karl-kani,Karl Kani,US,streetwear,https://www.karlkani.com,website,,https://www.karlkani.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Karl Kani | Iconic Streetwear for Men &amp; Women“, Domain www.karlkani.com → https://www.karlkani.com/"
+sixth-june,Sixth June,FR,streetwear,https://www.sixth-june.com,website,,https://www.sixth-june.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+unfair-athletics,Unfair Athletics,DE,streetwear,https://www.unfairathletics.com,website,,https://www.unfairathletics.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Unfair Athletics“, Domain www.unfairathletics.com → https://www.unfairathletics.com/"
+alpha-industries,Alpha Industries,US,streetwear,https://www.alphaindustries.com,website,,https://www.alphaindustries.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Authentic Bomber Jackets, Field Jackets, Parkas &amp; more.
+ | Alpha Industries“, Domain www.alphaindustries.com → https://www.alphaindustries.com/"
+obey,OBEY,US,streetwear,https://obeyclothing.com,website,,https://obeyclothing.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „OBEY
+ &ndash; OBEY CLOTHING“, Domain obeyclothing.com → https://obeyclothing.com/"
+huf,HUF,US,skate,https://hufworldwide.com,website,,https://hufworldwide.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Official HUF Worldwide - Skateboarding, Streetwear &amp; Sneaker Fashion“, Domain hufworldwide.com → https://hufworldwide.com/"
+element,Element,US,skate,https://www.elementbrand.com,website,,https://www.elementbrand.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „www.elementbrand.com“, Domain www.elementbrand.com → https://www.elementbrand.com/"
+thrasher,Thrasher,US,skate,https://www.thrashermagazine.com,website,,https://www.thrashermagazine.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Thrasher Magazine - Home“, Domain www.thrashermagazine.com → https://www.thrashermagazine.com/"
+polar-skate-co,Polar Skate Co.,SE,skate,https://www.polarskateco.com,website,,https://www.polarskateco.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Polar Skate Co.“, Domain polarskateco.com → https://polarskateco.com/"
+dime,Dime,CA,skate,https://dimemtl.com,website,,https://dimemtl.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Dime MTL“, Domain dimemtl.com → https://dimemtl.com/"
+fucking-awesome,Fucking Awesome,US,skate,https://fuckingawesome.com,website,,https://fuckingawesome.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+bronze-56k,Bronze 56K,US,skate,https://bronze56k.com,website,,https://bronze56k.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „BRONZE56K“, Domain shop.bronze56k.com → https://shop.bronze56k.com/"
+butter-goods,Butter Goods,AU,skate,https://www.buttergoods.com,website,,https://www.buttergoods.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Butter Goods“, Domain buttergoods.com → https://buttergoods.com/"
+pop-trading-company,Pop Trading Company,NL,skate,https://poptradingcompany.com,website,,https://poptradingcompany.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Pop Trading Company“, Domain poptradingcompany.com → https://poptradingcompany.com/"
+last-resort-ab,Last Resort AB,SE,skate,https://lastresortab.com,website,,https://lastresortab.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Last Resort AB“, Domain www.lastresortab.com → https://www.lastresortab.com/"
+gx1000,GX1000,US,skate,https://gx1000.com,website,,https://gx1000.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „GX1000“, Domain gx1000.com → https://gx1000.com/"
+alltimers,Alltimers,US,skate,https://alltimers.com,website,,https://alltimers.com,,failed,2026-12-21: HTTP 404 → https://alltimers.com/
+bianca-chandon,Bianca Chandon,US,skate,https://biancachandon.com,website,,https://biancachandon.com,,failed,2026-12-21: HTTP 402 → https://biancachandon.com/
+quartersnacks,Quartersnacks,US,skate,https://quartersnacks.com,website,,https://quartersnacks.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Quartersnacks - New York City Skateboarding &amp; Degeneracy“, Domain quartersnacks.com → https://quartersnacks.com/"
+santa-cruz,Santa Cruz,US,skate,https://santacruzskateboards.com,website,,https://santacruzskateboards.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Santa Cruz Skateboards“, Domain santacruzskateboards.com → https://santacruzskateboards.com/"
+globe,Globe,AU,skate,https://globebrand.com,website,,https://globebrand.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Globe Brand United States | Shoes | Skateboards | Clothing“, Domain globebrand.com → https://globebrand.com/"
+primitive,Primitive,US,skate,https://primitiveskate.com,website,,https://primitiveskate.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Primitive Skateboarding“, Domain primitiveskate.com → https://primitiveskate.com/"
+diamond-supply-co,Diamond Supply Co.,US,skate,https://www.diamondsupplyco.com,website,,https://www.diamondsupplyco.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Diamond Supply Co“, Domain diamondsupplyco.com → https://diamondsupplyco.com/"
+ripndip,RIPNDIP,US,skate,https://www.ripndipclothing.com,website,,https://www.ripndipclothing.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Ripndip Official - Apparel, Accessories, Skate &amp; Lord Nermal“, Domain ripndip.com → https://ripndip.com/"
+brixton,Brixton,US,skate,https://www.brixton.com,website,,https://www.brixton.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Welcome to Brixton.com | Brixton Hats, Apparel, Clothing &amp; Accessories“, Domain www.brixton.com → https://www.brixton.com/"
+rvca,RVCA,US,skate,https://www.rvca.com,website,,https://www.rvca.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „RVCA“, Domain rvca.com → https://rvca.com/"
+volcom,Volcom,US,skate,https://www.volcom.com,website,,https://www.volcom.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Volcom® | Skate, Surf &amp; Swimwear, Snowboarding Clothes &amp; More“, Domain www.volcom.com → https://www.volcom.com/"
+quiksilver,Quiksilver,US,skate,https://www.quiksilver.com,website,,https://www.quiksilver.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Quiksilver | Surf &amp; Snowboard Clothing“, Domain www.quiksilver.com → https://www.quiksilver.com/"
+billabong,Billabong,AU,skate,https://www.billabong.com,website,,https://www.billabong.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Billabong: Surf, Swim &amp; Lifestyle Clothing“, Domain www.billabong.com → https://www.billabong.com/"
+lrg,LRG,US,streetwear,https://l-r-g.com,website,,https://l-r-g.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „LRG Clothing | Since 1999“, Domain l-r-g.com → https://l-r-g.com/"
+mishka,Mishka,US,streetwear,https://mishkanyc.com,website,,https://mishkanyc.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Mishka“, Domain mishkanyc.com → https://mishkanyc.com/"
+brain-dead,Brain Dead,US,streetwear,https://wearebraindead.com,website,,https://wearebraindead.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Brain Dead“, Domain wearebraindead.com → https://wearebraindead.com/"
+noah,Noah,US,streetwear,https://noahny.com,website,,https://noahny.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Noah: Clothing Made Responsibly - Noah“, Domain noahny.com → https://noahny.com/"
+awake-ny,Awake NY,US,streetwear,https://awakenewyork.com,website,,https://awakenewyork.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Awake NY“, Domain awakenyclothing.com → https://awakenyclothing.com/"
+online-ceramics,Online Ceramics,US,independent,https://onlineceramics.com,website,,https://onlineceramics.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Studio Pottery for Sale | Online Ceramics UK“, Domain onlineceramics.com → https://onlineceramics.com/"
+pleasures,Pleasures,US,streetwear,https://pleasuresnow.com,website,,https://pleasuresnow.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PLEASURES“, Domain pleasuresnow.com → https://pleasuresnow.com/"
+undercover,Undercover,JP,designer,https://undercoverism.com,website,,https://undercoverism.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „UNDERCOVER“, Domain undercoverism.com → https://undercoverism.com/"
+neighborhood,NEIGHBORHOOD,JP,streetwear,https://www.neighborhood.jp,website,,https://www.neighborhood.jp,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „NEIGHBORHOOD“, Domain www.neighborhood.jp → https://www.neighborhood.jp/"
+wtaps,WTAPS,JP,streetwear,https://www.wtaps.com,website,,https://www.wtaps.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „WTAPS® Official Website.“, Domain wtaps.com → https://wtaps.com/"
+human-made,Human Made,JP,streetwear,https://humanmade.jp,website,,https://humanmade.jp,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.humanmade.jp → https://www.humanmade.jp/"
+visvim,visvim,JP,designer,https://www.visvim.tv,website,,https://www.visvim.tv,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „visvim“, Domain www.visvim.tv → https://www.visvim.tv/"
+sacai,sacai,JP,designer,https://www.sacai.jp,website,,https://www.sacai.jp,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „sacai Official Store サカイ オフィシャル“, Domain www.sacai.jp → https://www.sacai.jp/"
+comme-des-garcons,Comme des Garçons,JP,designer,https://www.comme-des-garcons.com,website,,https://www.comme-des-garcons.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.comme-des-garcons.com → https://www.comme-des-garcons.com/"
+maison-kitsune,Maison Kitsuné,FR,designer,https://maisonkitsune.com,website,,https://maisonkitsune.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „HOMEPAGE | Maison Kitsuné“, Domain maisonkitsune.com → https://maisonkitsune.com/us/"
+a-cold-wall,A-COLD-WALL*,GB,designer,https://www.a-cold-wall.com,website,,https://www.a-cold-wall.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „A-COLD-WALL* Official Site | ACW“, Domain www.a-cold-wall.com → https://www.a-cold-wall.com/"
+martine-rose,Martine Rose,GB,designer,https://www.martine-rose.com,website,,https://www.martine-rose.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Martine Rose | Official Website and Online Store“, Domain www.martine-rose.com → https://www.martine-rose.com/"
+wales-bonner,Wales Bonner,GB,designer,https://walesbonner.net,website,,https://walesbonner.net,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „WALES BONNER | Official Website and Online Boutique
+ &ndash; Wales Bonner“, Domain walesbonner.com → https://walesbonner.com/"
+ader-error,ADER error,KR,streetwear,https://adererror.com,website,,https://adererror.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „ADERERROR - ADERERROR｜공식 온라인 스토어“, Domain adererror.com → https://adererror.com/"
+thisisneverthat,thisisneverthat,KR,streetwear,https://thisisneverthat.com,website,,https://thisisneverthat.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „thisisneverthat® KR | 디스이즈네버댓“, Domain thisisneverthat.com → https://thisisneverthat.com/"
+wooyoungmi,WOOYOUNGMI,KR,designer,https://www.wooyoungmi.com,website,,https://www.wooyoungmi.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „WOOYOUNGMI.COM | 우영미 공식 온라인 스토어“, Domain www.wooyoungmi.com → https://www.wooyoungmi.com/"
+heron-preston,Heron Preston,US,designer,https://www.heronpreston.com,website,,https://www.heronpreston.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Heron Preston“, Domain heronpreston.com → https://heronpreston.com/"
+ambush,AMBUSH,JP,designer,https://www.ambushdesign.com,website,,https://www.ambushdesign.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „AMBUSH DESIGN｜アンブッシュデザイン“, Domain www.ambushdesign.com → https://www.ambushdesign.com/"
+undefeated,Undefeated,US,streetwear,https://undefeated.com,website,,https://undefeated.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Undefeated“, Domain undefeated.com → https://undefeated.com/"
+billionaire-boys-club,Billionaire Boys Club,US,streetwear,https://www.bbcicecream.com,website,,https://www.bbcicecream.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Billionaire Boys Club &amp; ICECREAM | US Official Site“ → https://www.bbcicecream.com/"
+places-faces,Places+Faces,GB,streetwear,https://placesplusfaces.com,website,,https://placesplusfaces.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PLACES+FACES“ → https://www.placesplusfaces.com/"
+denim-tears,Denim Tears,US,streetwear,https://denimtears.com,website,,https://denimtears.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Denim Tears
+ &ndash; DENIM TEARS“, Domain denimtears.com → https://denimtears.com/"
+who-decides-war,Who Decides War,US,designer,https://whodecideswar.com,website,,https://whodecideswar.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „WHO DECIDES WAR“, Domain whodecideswar.com → https://whodecideswar.com/"
+eric-emanuel,Eric Emanuel,US,streetwear,https://ericemanuel.com,website,,https://ericemanuel.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Eric Emanuel &ndash; eric emanuel“, Domain www.ericemanuel.com → https://www.ericemanuel.com/"
+sporty-rich,Sporty & Rich,US,streetwear,https://sportyandrich.com,website,,https://sportyandrich.com,2026-12-21,verified,"2026-12-21: HTTP 200, Markenname im Seiteninhalt → https://sportyandrich.com/"
+madhappy,Madhappy,US,streetwear,https://www.madhappy.com,website,,https://www.madhappy.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Madhappy | Official Site“, Domain www.madhappy.com → https://www.madhappy.com/"
+anti-social-social-club,Anti Social Social Club,US,streetwear,https://www.antisocialsocialclub.com,website,,https://www.antisocialsocialclub.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „AntiSocialSocialClub“, Domain www.antisocialsocialclub.com → https://www.antisocialsocialclub.com/"
+ksubi,Ksubi,AU,streetwear,https://ksubi.com,website,,https://ksubi.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Ksubi US | Shop The Latest Designer Streetwear &amp; Denim Online“, Domain ksubi.com → https://ksubi.com/"
+purple-brand,PURPLE BRAND,US,designer,https://www.purple-brand.com,website,,https://www.purple-brand.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PURPLE BRAND“, Domain purple-brand.com → https://purple-brand.com/"
+acne-studios,Acne Studios,SE,designer,https://www.acnestudios.com,website,,https://www.acnestudios.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Acne Studios - Shop the official site“, Domain www.acnestudios.com → https://www.acnestudios.com/us/en/home"
+our-legacy,Our Legacy,SE,designer,https://www.ourlegacy.com,website,,https://www.ourlegacy.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Our Legacy - Official Online Shop“, Domain www.ourlegacy.com → https://www.ourlegacy.com/"
+norse-projects,Norse Projects,DK,streetwear,https://www.norseprojects.com,website,,https://www.norseprojects.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Norse Projects“, Domain norseprojects.com → https://norseprojects.com/"
+wood-wood,Wood Wood,DK,streetwear,https://www.woodwood.com,website,,https://www.woodwood.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „WOOD WOOD - Official webshop | Clothing &amp; accessories“, Domain www.woodwood.com → https://www.woodwood.com/en-us"
+han-kjobenhavn,Han Kjøbenhavn,DK,designer,https://www.hankjobenhavn.com,website,,https://www.hankjobenhavn.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „HAN KJØBENHAVN | Home“ → https://hankjobenhavn.com/"
+soulland,Soulland,DK,streetwear,https://www.soulland.com,website,,https://www.soulland.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Soulland“, Domain soulland.com → https://soulland.com/en-us"
+arte-antwerp,Arte Antwerp,BE,streetwear,https://www.arte-antwerp.com,website,,https://www.arte-antwerp.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Arte Antwerp - Official Online Shop“, Domain arte-antwerp.com → https://arte-antwerp.com/"
+asket,ASKET,SE,streetwear,https://www.asket.com,website,,https://www.asket.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Asket | Permanent designs, obsessively refined“, Domain www.asket.com → https://www.asket.com/en-us"
+colorful-standard,Colorful Standard,DK,streetwear,https://colorfulstandard.com,website,,https://colorfulstandard.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Colorful Standard“, Domain colorfulstandard.com → https://colorfulstandard.com/en-us"
+pas-normal-studios,Pas Normal Studios,DK,sportswear,https://pasnormalstudios.com,website,,https://pasnormalstudios.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Pas Normal Studios | Premium Cycling Apparel“, Domain pasnormalstudios.com → https://pasnormalstudios.com/en-int"
+satisfy,Satisfy,FR,sportswear,https://satisfyrunning.com,website,,https://satisfyrunning.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „SATISFY | Running apparel developed to unlock the High.“, Domain satisfyrunning.com → https://satisfyrunning.com/"
+ciele,Ciele Athletics,CA,sportswear,https://cieleathletics.com,website,,https://cieleathletics.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Running Gear for Performance &amp; Protection - Ciele Athletics“, Domain cieleathletics.com → https://cieleathletics.com/"
+district-vision,District Vision,US,sportswear,https://www.districtvision.com,website,,https://www.districtvision.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „District Vision“, Domain districtvision.com → https://districtvision.com/"
+soar-running,Soar Running,GB,sportswear,https://soarrunning.com,website,,https://soarrunning.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+ami-paris,AMI Paris,FR,designer,https://www.amiparis.com,website,,https://www.amiparis.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Boutique en Ligne Officielle | AMI PARIS FR“, Domain www.amiparis.com → https://www.amiparis.com/"
+casablanca,Casablanca,FR,designer,https://casablancaparis.com,website,,https://casablancaparis.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Casablanca Paris Official Site - New Collection Available Now“, Domain casablancaparis.com → https://casablancaparis.com/"
+marine-serre,Marine Serre,FR,designer,https://www.marineserre.com,website,,https://www.marineserre.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Marine Serre - Official Website“, Domain www.marineserre.com → https://www.marineserre.com/"
+jacquemus,Jacquemus,FR,designer,https://www.jacquemus.com,website,,https://www.jacquemus.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.jacquemus.com → https://www.jacquemus.com/en_us"
+apc,A.P.C.,FR,designer,https://www.apc.fr,website,,https://www.apc.fr,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „A.P.C. Paris | Boutique officielle | A.P.C.“, Domain www.apc.fr → https://www.apc.fr/"
+avnier,AVNIER,FR,streetwear,https://avnier.com,website,,https://avnier.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „AVNIER“, Domain avnier.com → https://avnier.com/"
+drole-de-monsieur,Drôle de Monsieur,FR,streetwear,https://droledemonsieur.com,website,,https://droledemonsieur.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Drôle de Monsieur - Official Website | Men&#39;s clothing“, Domain droledemonsieur.com → https://droledemonsieur.com/"
+gcds,GCDS,IT,designer,https://gcds.com,website,,https://gcds.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „GCDS: Ready to Wear, Shoes and Accessories | Official Website“, Domain gcds.com → https://gcds.com/en-us"
+iuter,IUTER,IT,streetwear,https://www.iuter.com,website,,https://www.iuter.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „IUTER | Streetwear Brand from Milan – Official Store“, Domain iuter.com → https://iuter.com/"
+pompeii,Pompeii,ES,sneaker,https://pompeiibrand.com,website,,https://pompeiibrand.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „POMPEII - We Champion Walking.“, Domain pompeiibrand.com → https://pompeiibrand.com/"
+y-3,Y-3,DE,designer,https://www.y-3.com,website,,https://www.y-3.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+raf-simons,Raf Simons,BE,designer,https://rafsimons.com,website,,https://rafsimons.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „RAF SIMONS | HOME“, Domain rafsimons.com → https://rafsimons.com/"
+vetements,Vetements,CH,designer,https://vetementswebsite.com,website,,https://vetementswebsite.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „VETEMENTS Official Website of the Fashion Brand“, Domain www.vetements.com → https://www.vetements.com/"
+maison-margiela,Maison Margiela,FR,designer,https://www.maisonmargiela.com,website,,https://www.maisonmargiela.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Maison Margiela“, Domain www.maisonmargiela.com → https://www.maisonmargiela.com/en-us/"
+jil-sander,Jil Sander,DE,designer,https://www.jilsander.com,website,,https://www.jilsander.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Jil Sander | Official Online Store United States“, Domain www.jilsander.com → https://www.jilsander.com/en-us/"
+rick-owens,Rick Owens,FR,designer,https://www.rickowens.eu,website,,https://www.rickowens.eu,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „RICK OWENS | OFFICIAL WEBSITE“, Domain www.rickowens.eu → https://www.rickowens.eu/"
+balenciaga,Balenciaga,FR,designer,https://www.balenciaga.com,website,,https://www.balenciaga.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Balenciaga Official Online Boutique US“, Domain www.balenciaga.com → https://www.balenciaga.com/en-us"
+givenchy,Givenchy,FR,designer,https://www.givenchy.com,website,,https://www.givenchy.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.givenchy.com → https://www.givenchy.com/"
+prada,Prada,IT,designer,https://www.prada.com,website,,https://www.prada.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „PRADA United States Official Website and Online Store | PRADA - United States“, Domain www.prada.com → https://www.prada.com/us/en.html"
+gucci,Gucci,IT,designer,https://www.gucci.com,website,,https://www.gucci.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.gucci.com → https://www.gucci.com/us/en/"
+louis-vuitton,Louis Vuitton,FR,designer,https://www.louisvuitton.com,website,,https://www.louisvuitton.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.louisvuitton.com → https://www.louisvuitton.com/"
+dior,Dior,FR,designer,https://www.dior.com,website,,https://www.dior.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.dior.com → https://www.dior.com/"
+loewe,LOEWE,ES,designer,https://www.loewe.com,website,,https://www.loewe.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Loewe | Designer Bags, Clothing, Accessories for Women &amp; Men - LOEWE USA Off“, Domain www.loewe.com → https://www.loewe.com/usa/en/home"
+bottega-veneta,Bottega Veneta,IT,designer,https://www.bottegaveneta.com,website,,https://www.bottegaveneta.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Bottega Veneta® US | Official Online Store“, Domain www.bottegaveneta.com → https://www.bottegaveneta.com/en-us"
+kenzo,KENZO,FR,designer,https://www.kenzo.com,website,,https://www.kenzo.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.kenzo.com → https://www.kenzo.com/"
+lanvin,Lanvin,FR,designer,https://www.lanvin.com,website,,https://www.lanvin.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „LANVIN - Official Website | Luxury clothing and accessories“, Domain www.lanvin.com → https://www.lanvin.com/en-us/"
+alexander-mcqueen,Alexander McQueen,GB,designer,https://www.alexandermcqueen.com,website,,https://www.alexandermcqueen.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.alexandermcqueen.com → https://www.alexandermcqueen.com/en-us"
+burberry,Burberry,GB,designer,https://www.burberry.com,website,,https://www.burberry.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.burberry.com → https://www.burberry.com/"
+ralph-lauren,Ralph Lauren,US,designer,https://www.ralphlauren.com,website,,https://www.ralphlauren.com,2026-12-21,verified,"2026-12-21: HTTP 307, Domain www.ralphlauren.com → https://www.ralphlauren.com/"
+tommy-hilfiger,Tommy Hilfiger,US,streetwear,https://www.tommy.com,website,,https://www.tommy.com,,failed,"2026-12-21: HTTP 403, kein Markenbezug erkennbar → https://usa.tommy.com/en"
+calvin-klein,Calvin Klein,US,streetwear,https://www.calvinklein.com,website,,https://www.calvinklein.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.calvinklein.com → https://www.calvinklein.com/"
+levis,Levi's,US,streetwear,https://www.levi.com,website,,https://www.levi.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.levi.com → https://www.levi.com/"
+wrangler,Wrangler,US,streetwear,https://www.wrangler.com,website,,https://www.wrangler.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.wrangler.com → https://www.wrangler.com/"
+lee,Lee,US,streetwear,https://www.lee.com,website,,https://www.lee.com,2026-12-21,verified,"2026-12-21: HTTP 403 (Bot-Schutz), Domain www.lee.com → https://www.lee.com/"
+diesel,Diesel,IT,designer,https://www.diesel.com,website,,https://www.diesel.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Diesel - Country Selector“, Domain diesel.com → https://diesel.com/"
+g-star-raw,G-Star RAW,NL,streetwear,https://www.g-star.com,website,,https://www.g-star.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.g-star.com → https://www.g-star.com/en_us"
+hugo-boss,BOSS,DE,designer,https://www.hugoboss.com,website,,https://www.hugoboss.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „HUGO BOSS Official Online Shop | Menswear & Womenswear“, Domain www.hugoboss.com → https://www.hugoboss.com/us/home"
+barbour,Barbour,GB,outdoor,https://www.barbour.com,website,,https://www.barbour.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Barbour US Official Website“, Domain www.barbour.com → https://www.barbour.com/us/"
+herschel,Herschel Supply Co.,CA,streetwear,https://herschel.com,website,,https://herschel.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Herschel Supply Co. USA“, Domain herschel.com → https://herschel.com/"
+eastpak,Eastpak,US,streetwear,https://www.eastpak.com,website,,https://www.eastpak.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Eastpak Official Store | Built To Resist | 30 Year Warranty“, Domain us.eastpak.com → https://us.eastpak.com/"
+jansport,JanSport,US,streetwear,https://www.jansport.com,website,,https://www.jansport.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Backpacks, Bags, Luggage &amp; Accessories |  JanSport US“, Domain www.jansport.com → https://www.jansport.com/en-us"
+iriedaily,Iriedaily,DE,streetwear,https://www.iriedaily.com,website,,https://www.iriedaily.com,,failed,2026-12-21: Nicht erreichbar: fetch failed
+mazine,Mazine,DE,streetwear,https://www.mazine.de,website,,https://www.mazine.de,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Mazine - Everybody From Everywhere! &ndash; MAZINE“, Domain mazine.de → https://mazine.de/"
+djinns,Djinns,DE,streetwear,https://www.djinns.de,website,,https://www.djinns.de,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „djinns.de steht zum Verkauf“ → https://ts1.domainname.de/ts1domains/djinns.de"
+cleptomanicx,Cleptomanicx,DE,skate,https://www.cleptomanicx.com,website,,https://www.cleptomanicx.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Cleptomanicx - Official Shop“, Domain cleptomanicx.com → https://cleptomanicx.com/"
+ragwear,Ragwear,DE,streetwear,https://www.ragwear.com,website,,https://www.ragwear.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain www.ragwear.com → https://www.ragwear.com/"
+alife-and-kickin,Alife and Kickin,DE,streetwear,https://www.alifeandkickin.com,website,,https://www.alifeandkickin.com,2026-12-21,verified,"2026-12-21: HTTP 200, Domain alifeandkickin.com → https://alifeandkickin.com/"
+armedangels,ARMEDANGELS,DE,streetwear,https://www.armedangels.com,website,,https://www.armedangels.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Timeless Fashion for Women &amp; Men | ARMEDANGELS“, Domain www.armedangels.com → https://www.armedangels.com/en-us"
+ucon-acrobatics,Ucon Acrobatics,DE,streetwear,https://www.ucon-acrobatics.com,website,,https://www.ucon-acrobatics.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Ucon Acrobatics - Minimalist Backpacks designed in Berlin“, Domain ucon-acrobatics.com → https://ucon-acrobatics.com/"
+snocks,SNOCKS,DE,streetwear,https://snocks.com,website,,https://snocks.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „SNOCKS. feel the fit.“, Domain snocks.com → https://snocks.com/"
+merz-b-schwanen,Merz b. Schwanen,DE,streetwear,https://www.merzbschwanen.com,website,,https://www.merzbschwanen.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Merz b. Schwanen“, Domain www.merzbschwanen.com → https://www.merzbschwanen.com/"
+ottolinger,Ottolinger,DE,designer,https://ottolinger.com,website,,https://ottolinger.com,2026-12-21,verified,"2026-12-21: HTTP 200, Titel „Ottolinger — Home“, Domain ottolinger.com → https://ottolinger.com/"
